@@ -1,0 +1,923 @@
+2023-10-27 11:31:28.834  INFO 9324 --- [main] c.h.msa.zuul.MicroServiceApplication     : No active profile set, falling back to default profiles: default
+2023-10-27 11:31:29.450  WARN 9324 --- [main] o.s.boot.actuate.endpoint.EndpointId     : Endpoint ID 'service-registry' contains invalid characters, please migrate to a valid format.
+2023-10-27 11:31:29.456  WARN 9324 --- [main] o.s.boot.actuate.endpoint.EndpointId     : Endpoint ID 'hystrix.stream' contains invalid characters, please migrate to a valid format.
+2023-10-27 11:31:29.583  INFO 9324 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=e39b916a-97c5-3d74-8ea7-64de3cfa7edf
+2023-10-27 11:31:29.940  INFO 9324 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.autoconfigure.ConfigurationPropertiesRebinderAutoConfiguration' of type [org.springframework.cloud.autoconfigure.ConfigurationPropertiesRebinderAutoConfiguration$$EnhancerBySpringCGLIB$$506d378d] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2023-10-27 11:31:30.096  INFO 9324 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 9998 (http)
+2023-10-27 11:31:30.112  INFO 9324 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2023-10-27 11:31:30.112  INFO 9324 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.22]
+2023-10-27 11:31:30.243  INFO 9324 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2023-10-27 11:31:30.244 DEBUG 9324 --- [main] o.s.web.context.ContextLoader            : Published root WebApplicationContext as ServletContext attribute with name [org.springframework.web.context.WebApplicationContext.ROOT]
+2023-10-27 11:31:30.244  INFO 9324 --- [main] o.s.web.context.ContextLoader            : Root WebApplicationContext: initialization completed in 1397 ms
+2023-10-27 11:31:30.309  WARN 9324 --- [main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2023-10-27 11:31:30.309  INFO 9324 --- [main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2023-10-27 11:31:30.328  INFO 9324 --- [main] c.netflix.config.DynamicPropertyFactory  : DynamicPropertyFactory is initialized with configuration sources: com.netflix.config.ConcurrentCompositeConfiguration@5faeeb56
+2023-10-27 11:31:31.546  INFO 9324 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2023-10-27 11:31:32.784  INFO 9324 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2023-10-27 11:31:33.039 DEBUG 9324 --- [main] o.springframework.web.filter.CorsFilter  : Filter 'corsFilter' configured for use
+2023-10-27 11:31:33.107  WARN 9324 --- [main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2023-10-27 11:31:33.107  INFO 9324 --- [main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2023-10-27 11:31:33.140 DEBUG 9324 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/**/favicon.ico] in 'faviconHandlerMapping'
+2023-10-27 11:31:33.244  INFO 9324 --- [main] o.s.s.concurrent.ThreadPoolTaskExecutor  : Initializing ExecutorService 'applicationTaskExecutor'
+2023-10-27 11:31:33.253 DEBUG 9324 --- [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2023-10-27 11:31:33.284 DEBUG 9324 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 2 mappings in 'requestMappingHandlerMapping'
+2023-10-27 11:31:33.297 DEBUG 9324 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2023-10-27 11:31:33.303 DEBUG 9324 --- [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2023-10-27 11:31:33.649  INFO 9324 --- [main] o.s.c.n.zuul.ZuulFilterInitializer       : Starting filter initializer
+2023-10-27 11:31:33.668  INFO 9324 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+2023-10-27 11:31:33.716  INFO 9324 --- [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2023-10-27 11:31:33.782  INFO 9324 --- [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2023-10-27 11:31:33.837  INFO 9324 --- [main] c.n.d.provider.DiscoveryJerseyProvider   : Using JSON encoding codec LegacyJacksonJson
+2023-10-27 11:31:33.837  INFO 9324 --- [main] c.n.d.provider.DiscoveryJerseyProvider   : Using JSON decoding codec LegacyJacksonJson
+2023-10-27 11:31:33.943  INFO 9324 --- [main] c.n.d.provider.DiscoveryJerseyProvider   : Using XML encoding codec XStreamXml
+2023-10-27 11:31:33.943  INFO 9324 --- [main] c.n.d.provider.DiscoveryJerseyProvider   : Using XML decoding codec XStreamXml
+2023-10-27 11:31:34.030  INFO 9324 --- [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2023-10-27 11:31:34.112  INFO 9324 --- [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2023-10-27 11:31:34.112  INFO 9324 --- [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2023-10-27 11:31:34.112  INFO 9324 --- [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2023-10-27 11:31:34.112  INFO 9324 --- [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2023-10-27 11:31:34.112  INFO 9324 --- [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2023-10-27 11:31:34.112  INFO 9324 --- [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2023-10-27 11:31:34.112  INFO 9324 --- [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2023-10-27 11:31:34.211  INFO 9324 --- [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2023-10-27 11:31:34.213  INFO 9324 --- [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2023-10-27 11:31:34.215  INFO 9324 --- [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2023-10-27 11:31:34.218  INFO 9324 --- [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1698373894217 with initial instances count: 1
+2023-10-27 11:31:34.219  INFO 9324 --- [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application MSA-ARCHITECTURE-SERVER-ZUUL with eureka with status UP
+2023-10-27 11:31:34.219  INFO 9324 --- [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1698373894219, current=UP, previous=STARTING]
+2023-10-27 11:31:34.221  INFO 9324 --- [DiscoveryClient-InstanceInfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_MSA-ARCHITECTURE-SERVER-ZUUL/192.168.179.1: registering service...
+2023-10-27 11:31:34.254  INFO 9324 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 9998 (http) with context path ''
+2023-10-27 11:31:34.255  INFO 9324 --- [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 9998
+2023-10-27 11:31:34.256  INFO 9324 --- [main] c.h.msa.zuul.MicroServiceApplication     : Started MicroServiceApplication in 8.205 seconds (JVM running for 9.703)
+2023-10-27 11:31:34.258  INFO 9324 --- [DiscoveryClient-InstanceInfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_MSA-ARCHITECTURE-SERVER-ZUUL/192.168.179.1 - registration status: 204
+2023-10-27 11:31:34.754  INFO 9324 --- [RMI TCP Connection(1)-172.30.1.35] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-10-27 11:31:34.754  INFO 9324 --- [RMI TCP Connection(1)-172.30.1.35] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2023-10-27 11:31:34.754 DEBUG 9324 --- [RMI TCP Connection(1)-172.30.1.35] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2023-10-27 11:31:34.763 DEBUG 9324 --- [RMI TCP Connection(1)-172.30.1.35] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2023-10-27 11:31:34.763  INFO 9324 --- [RMI TCP Connection(1)-172.30.1.35] o.s.web.servlet.DispatcherServlet        : Completed initialization in 9 ms
+2023-10-27 11:31:44.748  INFO 18408 --- [main] c.c.c.ConfigServicePropertySourceLocator : Fetching config from server at : http://localhost:8888
+2023-10-27 11:31:44.809 DEBUG 18408 --- [main] o.s.web.client.RestTemplate              : HTTP GET http://localhost:8888/msa-service-coffee-member/default
+2023-10-27 11:31:44.871 DEBUG 18408 --- [main] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
+2023-10-27 11:31:46.907  INFO 18408 --- [main] c.c.c.ConfigServicePropertySourceLocator : Connect Timeout Exception on Url - http://localhost:8888. Will be trying the next url if available
+2023-10-27 11:31:46.907  WARN 18408 --- [main] c.c.c.ConfigServicePropertySourceLocator : Could not locate PropertySource: I/O error on GET request for "http://localhost:8888/msa-service-coffee-member/default": Connection refused: connect; nested exception is java.net.ConnectException: Connection refused: connect
+2023-10-27 11:31:46.909  INFO 18408 --- [main] c.h.msa.member.MicroServiceApplication   : No active profile set, falling back to default profiles: default
+2023-10-27 11:31:47.728  INFO 18408 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data repositories in DEFAULT mode.
+2023-10-27 11:31:47.830  INFO 18408 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 77ms. Found 1 repository interfaces.
+2023-10-27 11:31:48.040  INFO 18408 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=f23989f9-7376-3a24-8d76-fa9d2b683a7a
+2023-10-27 11:31:48.115  INFO 18408 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration$$EnhancerBySpringCGLIB$$20a4b686] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2023-10-27 11:31:48.186  INFO 18408 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.autoconfigure.ConfigurationPropertiesRebinderAutoConfiguration' of type [org.springframework.cloud.autoconfigure.ConfigurationPropertiesRebinderAutoConfiguration$$EnhancerBySpringCGLIB$$3cbeb983] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2023-10-27 11:31:48.357  INFO 18408 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+2023-10-27 11:31:48.375  INFO 18408 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2023-10-27 11:31:48.375  INFO 18408 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.22]
+2023-10-27 11:31:48.592  INFO 18408 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2023-10-27 11:31:48.592 DEBUG 18408 --- [main] o.s.web.context.ContextLoader            : Published root WebApplicationContext as ServletContext attribute with name [org.springframework.web.context.WebApplicationContext.ROOT]
+2023-10-27 11:31:48.593  INFO 18408 --- [main] o.s.web.context.ContextLoader            : Root WebApplicationContext: initialization completed in 1676 ms
+2023-10-27 11:31:48.915  INFO 18408 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2023-10-27 11:31:49.067  INFO 18408 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2023-10-27 11:31:49.132  INFO 18408 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [
+	name: default
+	...]
+2023-10-27 11:31:49.202  INFO 18408 --- [main] org.hibernate.Version                    : HHH000412: Hibernate Core {5.3.10.Final}
+2023-10-27 11:31:49.203  INFO 18408 --- [main] org.hibernate.cfg.Environment            : HHH000206: hibernate.properties not found
+2023-10-27 11:31:49.565  INFO 18408 --- [main] o.hibernate.annotations.common.Version   : HCANN000001: Hibernate Commons Annotations {5.0.4.Final}
+2023-10-27 11:31:49.723  INFO 18408 --- [main] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2023-10-27 11:31:50.286  INFO 18408 --- [main] o.h.t.schema.internal.SchemaCreatorImpl  : HHH000476: Executing import script 'org.hibernate.tool.schema.internal.exec.ScriptSourceInputNonExistentImpl@69ae7632'
+2023-10-27 11:31:50.288  INFO 18408 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-10-27 11:31:50.767  WARN 18408 --- [main] aWebConfiguration$JpaWebMvcConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-10-27 11:31:50.813 DEBUG 18408 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 10 mappings in 'requestMappingHandlerMapping'
+2023-10-27 11:31:50.860  INFO 18408 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [public org.springframework.http.ResponseEntity<springfox.documentation.spring.web.json.Json> springfox.documentation.swagger2.web.Swagger2Controller.getDocumentation(java.lang.String,javax.servlet.http.HttpServletRequest)]
+2023-10-27 11:31:50.878  WARN 18408 --- [main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2023-10-27 11:31:50.878  INFO 18408 --- [main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2023-10-27 11:31:50.881  WARN 18408 --- [main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2023-10-27 11:31:50.881  INFO 18408 --- [main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2023-10-27 11:31:50.914 DEBUG 18408 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/**/favicon.ico] in 'faviconHandlerMapping'
+2023-10-27 11:31:50.984  INFO 18408 --- [main] o.s.s.concurrent.ThreadPoolTaskExecutor  : Initializing ExecutorService 'applicationTaskExecutor'
+2023-10-27 11:31:51.002 DEBUG 18408 --- [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2023-10-27 11:31:51.028 DEBUG 18408 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**, /static/**] in 'resourceHandlerMapping'
+2023-10-27 11:31:51.034 DEBUG 18408 --- [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2023-10-27 11:31:52.256  INFO 18408 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2023-10-27 11:31:53.420  INFO 18408 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2023-10-27 11:31:53.524  INFO 18408 --- [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2023-10-27 11:31:53.549  INFO 18408 --- [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2023-10-27 11:31:53.666  INFO 18408 --- [main] c.n.d.provider.DiscoveryJerseyProvider   : Using JSON encoding codec LegacyJacksonJson
+2023-10-27 11:31:53.666  INFO 18408 --- [main] c.n.d.provider.DiscoveryJerseyProvider   : Using JSON decoding codec LegacyJacksonJson
+2023-10-27 11:31:53.777  INFO 18408 --- [main] c.n.d.provider.DiscoveryJerseyProvider   : Using XML encoding codec XStreamXml
+2023-10-27 11:31:53.777  INFO 18408 --- [main] c.n.d.provider.DiscoveryJerseyProvider   : Using XML decoding codec XStreamXml
+2023-10-27 11:31:53.888  INFO 18408 --- [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2023-10-27 11:31:53.974  INFO 18408 --- [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2023-10-27 11:31:53.974  INFO 18408 --- [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2023-10-27 11:31:53.974  INFO 18408 --- [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2023-10-27 11:31:53.974  INFO 18408 --- [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2023-10-27 11:31:53.974  INFO 18408 --- [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2023-10-27 11:31:53.975  INFO 18408 --- [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2023-10-27 11:31:53.975  INFO 18408 --- [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2023-10-27 11:31:54.059  INFO 18408 --- [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2023-10-27 11:31:54.061  INFO 18408 --- [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2023-10-27 11:31:54.062  INFO 18408 --- [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2023-10-27 11:31:54.064  INFO 18408 --- [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1698373914064 with initial instances count: 1
+2023-10-27 11:31:54.066  INFO 18408 --- [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application MSA-SERVICE-COFFEE-MEMBER with eureka with status UP
+2023-10-27 11:31:54.067  INFO 18408 --- [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1698373914067, current=UP, previous=STARTING]
+2023-10-27 11:31:54.069  INFO 18408 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Context refreshed
+2023-10-27 11:31:54.069  INFO 18408 --- [DiscoveryClient-InstanceInfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_MSA-SERVICE-COFFEE-MEMBER/192.168.179.1: registering service...
+2023-10-27 11:31:54.085  INFO 18408 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+2023-10-27 11:31:54.096  INFO 18408 --- [DiscoveryClient-InstanceInfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_MSA-SERVICE-COFFEE-MEMBER/192.168.179.1 - registration status: 204
+2023-10-27 11:31:54.117  INFO 18408 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+2023-10-27 11:31:54.230  INFO 18408 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path ''
+2023-10-27 11:31:54.230  INFO 18408 --- [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8081
+2023-10-27 11:31:54.232  INFO 18408 --- [main] c.h.msa.member.MicroServiceApplication   : Started MicroServiceApplication in 12.302 seconds (JVM running for 13.556)
+2023-10-27 11:32:03.064  INFO 19276 --- [main] c.h.msa.order.MicroServiceApplication    : No active profile set, falling back to default profiles: default
+2023-10-27 11:32:03.913  INFO 19276 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data repositories in DEFAULT mode.
+2023-10-27 11:32:03.975  INFO 19276 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 57ms. Found 1 repository interfaces.
+2023-10-27 11:32:04.057  WARN 19276 --- [main] o.s.boot.actuate.endpoint.EndpointId     : Endpoint ID 'service-registry' contains invalid characters, please migrate to a valid format.
+2023-10-27 11:32:04.063  WARN 19276 --- [main] o.s.boot.actuate.endpoint.EndpointId     : Endpoint ID 'hystrix.stream' contains invalid characters, please migrate to a valid format.
+2023-10-27 11:32:04.206  INFO 19276 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=947a0003-ff91-3c87-abf1-068b3b75a46e
+2023-10-27 11:32:04.226  INFO 19276 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'com.hoony.msa.order.springboot.feign.IMemberClient' of type [org.springframework.cloud.openfeign.FeignClientFactoryBean] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2023-10-27 11:32:04.305  INFO 19276 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration$$EnhancerBySpringCGLIB$$39e5085a] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2023-10-27 11:32:04.383  INFO 19276 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.autoconfigure.ConfigurationPropertiesRebinderAutoConfiguration' of type [org.springframework.cloud.autoconfigure.ConfigurationPropertiesRebinderAutoConfiguration$$EnhancerBySpringCGLIB$$55ff0b57] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2023-10-27 11:32:04.567  INFO 19276 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8082 (http)
+2023-10-27 11:32:04.585  INFO 19276 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2023-10-27 11:32:04.585  INFO 19276 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.22]
+2023-10-27 11:32:04.741  INFO 19276 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2023-10-27 11:32:04.741 DEBUG 19276 --- [main] o.s.web.context.ContextLoader            : Published root WebApplicationContext as ServletContext attribute with name [org.springframework.web.context.WebApplicationContext.ROOT]
+2023-10-27 11:32:04.741  INFO 19276 --- [main] o.s.web.context.ContextLoader            : Root WebApplicationContext: initialization completed in 1666 ms
+2023-10-27 11:32:04.829  WARN 19276 --- [main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2023-10-27 11:32:04.829  INFO 19276 --- [main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2023-10-27 11:32:04.835  INFO 19276 --- [main] c.netflix.config.DynamicPropertyFactory  : DynamicPropertyFactory is initialized with configuration sources: com.netflix.config.ConcurrentCompositeConfiguration@3c2dda7c
+2023-10-27 11:32:06.236  INFO 19276 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2023-10-27 11:32:06.463  INFO 19276 --- [main] o.s.b.a.e.web.ServletEndpointRegistrar   : Registered '/actuator/hystrix.stream' to hystrix.stream-actuator-endpoint
+2023-10-27 11:32:06.531  INFO 19276 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2023-10-27 11:32:06.590  INFO 19276 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2023-10-27 11:32:06.626  INFO 19276 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [
+	name: default
+	...]
+2023-10-27 11:32:06.665  INFO 19276 --- [main] org.hibernate.Version                    : HHH000412: Hibernate Core {5.3.10.Final}
+2023-10-27 11:32:06.666  INFO 19276 --- [main] org.hibernate.cfg.Environment            : HHH000206: hibernate.properties not found
+2023-10-27 11:32:06.768  INFO 19276 --- [main] o.hibernate.annotations.common.Version   : HCANN000001: Hibernate Commons Annotations {5.0.4.Final}
+2023-10-27 11:32:06.862  INFO 19276 --- [main] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2023-10-27 11:32:07.281  INFO 19276 --- [main] o.h.t.schema.internal.SchemaCreatorImpl  : HHH000476: Executing import script 'org.hibernate.tool.schema.internal.exec.ScriptSourceInputNonExistentImpl@6700374f'
+2023-10-27 11:32:07.283  INFO 19276 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-10-27 11:32:07.683  WARN 19276 --- [main] aWebConfiguration$JpaWebMvcConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-10-27 11:32:07.748 DEBUG 19276 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 11 mappings in 'requestMappingHandlerMapping'
+2023-10-27 11:32:07.813  INFO 19276 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint(s) beneath base path '/actuator'
+2023-10-27 11:32:07.883  INFO 19276 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [public org.springframework.http.ResponseEntity<springfox.documentation.spring.web.json.Json> springfox.documentation.swagger2.web.Swagger2Controller.getDocumentation(java.lang.String,javax.servlet.http.HttpServletRequest)]
+2023-10-27 11:32:07.926 DEBUG 19276 --- [main] o.s.w.s.v.f.FreeMarkerConfigurer         : File system access not preferred: using SpringTemplateLoader
+2023-10-27 11:32:07.935  WARN 19276 --- [main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2023-10-27 11:32:07.935  INFO 19276 --- [main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2023-10-27 11:32:07.970 DEBUG 19276 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/**/favicon.ico] in 'faviconHandlerMapping'
+2023-10-27 11:32:08.042  INFO 19276 --- [main] o.s.s.concurrent.ThreadPoolTaskExecutor  : Initializing ExecutorService 'applicationTaskExecutor'
+2023-10-27 11:32:08.056 DEBUG 19276 --- [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2023-10-27 11:32:08.081 DEBUG 19276 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**, /static/**] in 'resourceHandlerMapping'
+2023-10-27 11:32:08.087 DEBUG 19276 --- [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2023-10-27 11:32:09.439  INFO 19276 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2023-10-27 11:32:09.579  INFO 19276 --- [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2023-10-27 11:32:09.601  INFO 19276 --- [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2023-10-27 11:32:09.714  INFO 19276 --- [main] c.n.d.provider.DiscoveryJerseyProvider   : Using JSON encoding codec LegacyJacksonJson
+2023-10-27 11:32:09.714  INFO 19276 --- [main] c.n.d.provider.DiscoveryJerseyProvider   : Using JSON decoding codec LegacyJacksonJson
+2023-10-27 11:32:09.818  INFO 19276 --- [main] c.n.d.provider.DiscoveryJerseyProvider   : Using XML encoding codec XStreamXml
+2023-10-27 11:32:09.818  INFO 19276 --- [main] c.n.d.provider.DiscoveryJerseyProvider   : Using XML decoding codec XStreamXml
+2023-10-27 11:32:09.931  INFO 19276 --- [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2023-10-27 11:32:10.015  INFO 19276 --- [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2023-10-27 11:32:10.015  INFO 19276 --- [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2023-10-27 11:32:10.015  INFO 19276 --- [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2023-10-27 11:32:10.015  INFO 19276 --- [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2023-10-27 11:32:10.015  INFO 19276 --- [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2023-10-27 11:32:10.016  INFO 19276 --- [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2023-10-27 11:32:10.016  INFO 19276 --- [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2023-10-27 11:32:10.122  INFO 19276 --- [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2023-10-27 11:32:10.124  INFO 19276 --- [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2023-10-27 11:32:10.125  INFO 19276 --- [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2023-10-27 11:32:10.127  INFO 19276 --- [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1698373930127 with initial instances count: 3
+2023-10-27 11:32:10.129  INFO 19276 --- [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application MSA-SERVICE-COFFEE-ORDER with eureka with status UP
+2023-10-27 11:32:10.130  INFO 19276 --- [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1698373930130, current=UP, previous=STARTING]
+2023-10-27 11:32:10.131  INFO 19276 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Context refreshed
+2023-10-27 11:32:10.132  INFO 19276 --- [DiscoveryClient-InstanceInfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_MSA-SERVICE-COFFEE-ORDER/192.168.179.1: registering service...
+2023-10-27 11:32:10.147  INFO 19276 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+2023-10-27 11:32:10.171  INFO 19276 --- [DiscoveryClient-InstanceInfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_MSA-SERVICE-COFFEE-ORDER/192.168.179.1 - registration status: 204
+2023-10-27 11:32:10.173  INFO 19276 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+2023-10-27 11:32:10.344  INFO 19276 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8082 (http) with context path ''
+2023-10-27 11:32:10.344  INFO 19276 --- [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8082
+2023-10-27 11:32:10.346  INFO 19276 --- [main] c.h.msa.order.MicroServiceApplication    : Started MicroServiceApplication in 10.087 seconds (JVM running for 10.9)
+2023-10-27 11:32:10.908  INFO 19276 --- [RMI TCP Connection(2)-172.30.1.35] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2023-10-27 11:32:10.914  INFO 19276 --- [RMI TCP Connection(1)-172.30.1.35] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-10-27 11:32:10.914  INFO 19276 --- [RMI TCP Connection(1)-172.30.1.35] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2023-10-27 11:32:10.914 DEBUG 19276 --- [RMI TCP Connection(1)-172.30.1.35] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2023-10-27 11:32:10.927 DEBUG 19276 --- [RMI TCP Connection(1)-172.30.1.35] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2023-10-27 11:32:10.928  INFO 19276 --- [RMI TCP Connection(1)-172.30.1.35] o.s.web.servlet.DispatcherServlet        : Completed initialization in 14 ms
+2023-10-27 11:32:10.946  INFO 19276 --- [RMI TCP Connection(2)-172.30.1.35] o.s.a.r.c.CachingConnectionFactory       : Created new connection: rabbitConnectionFactory#6f4fc83f:0/SimpleConnection@2a96e74a [delegate=amqp://guest@127.0.0.1:5672/, localPort= 61096]
+2023-10-27 11:32:19.419  INFO 9440 --- [main] c.h.msa.status.MicroServiceApplication   : No active profile set, falling back to default profiles: default
+2023-10-27 11:32:20.060  INFO 9440 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data repositories in DEFAULT mode.
+2023-10-27 11:32:20.127  INFO 9440 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 62ms. Found 1 repository interfaces.
+2023-10-27 11:32:20.295  INFO 9440 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=06ed8b45-de92-3bd5-84e2-d405ffdc5435
+2023-10-27 11:32:20.372  INFO 9440 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration' of type [org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration$$EnhancerBySpringCGLIB$$a1534fa1] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2023-10-27 11:32:20.443  INFO 9440 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.autoconfigure.ConfigurationPropertiesRebinderAutoConfiguration' of type [org.springframework.cloud.autoconfigure.ConfigurationPropertiesRebinderAutoConfiguration$$EnhancerBySpringCGLIB$$bd6d529e] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2023-10-27 11:32:20.612  INFO 9440 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8083 (http)
+2023-10-27 11:32:20.630  INFO 9440 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2023-10-27 11:32:20.630  INFO 9440 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.22]
+2023-10-27 11:32:20.775  INFO 9440 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2023-10-27 11:32:20.776 DEBUG 9440 --- [main] o.s.web.context.ContextLoader            : Published root WebApplicationContext as ServletContext attribute with name [org.springframework.web.context.WebApplicationContext.ROOT]
+2023-10-27 11:32:20.776  INFO 9440 --- [main] o.s.web.context.ContextLoader            : Root WebApplicationContext: initialization completed in 1349 ms
+2023-10-27 11:32:20.939  INFO 9440 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2023-10-27 11:32:21.001  INFO 9440 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2023-10-27 11:32:21.041  INFO 9440 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [
+	name: default
+	...]
+2023-10-27 11:32:21.080  INFO 9440 --- [main] org.hibernate.Version                    : HHH000412: Hibernate Core {5.3.10.Final}
+2023-10-27 11:32:21.082  INFO 9440 --- [main] org.hibernate.cfg.Environment            : HHH000206: hibernate.properties not found
+2023-10-27 11:32:21.171  INFO 9440 --- [main] o.hibernate.annotations.common.Version   : HCANN000001: Hibernate Commons Annotations {5.0.4.Final}
+2023-10-27 11:32:21.266  INFO 9440 --- [main] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.H2Dialect
+2023-10-27 11:32:21.616  INFO 9440 --- [main] o.h.t.schema.internal.SchemaCreatorImpl  : HHH000476: Executing import script 'org.hibernate.tool.schema.internal.exec.ScriptSourceInputNonExistentImpl@3c34c491'
+2023-10-27 11:32:21.618  INFO 9440 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2023-10-27 11:32:22.013  WARN 9440 --- [main] aWebConfiguration$JpaWebMvcConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2023-10-27 11:32:22.049 DEBUG 9440 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 9 mappings in 'requestMappingHandlerMapping'
+2023-10-27 11:32:22.097  INFO 9440 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [public org.springframework.http.ResponseEntity<springfox.documentation.spring.web.json.Json> springfox.documentation.swagger2.web.Swagger2Controller.getDocumentation(java.lang.String,javax.servlet.http.HttpServletRequest)]
+2023-10-27 11:32:22.125  WARN 9440 --- [main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2023-10-27 11:32:22.125  INFO 9440 --- [main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2023-10-27 11:32:22.127  WARN 9440 --- [main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2023-10-27 11:32:22.127  INFO 9440 --- [main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2023-10-27 11:32:22.162 DEBUG 9440 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/**/favicon.ico] in 'faviconHandlerMapping'
+2023-10-27 11:32:22.236  INFO 9440 --- [main] o.s.s.concurrent.ThreadPoolTaskExecutor  : Initializing ExecutorService 'applicationTaskExecutor'
+2023-10-27 11:32:22.253 DEBUG 9440 --- [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2023-10-27 11:32:22.281 DEBUG 9440 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**, /static/**] in 'resourceHandlerMapping'
+2023-10-27 11:32:22.287 DEBUG 9440 --- [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2023-10-27 11:32:23.555  INFO 9440 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2023-10-27 11:32:24.716  INFO 9440 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2023-10-27 11:32:24.857  INFO 9440 --- [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2023-10-27 11:32:24.877  INFO 9440 --- [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2023-10-27 11:32:25.009  INFO 9440 --- [main] c.n.d.provider.DiscoveryJerseyProvider   : Using JSON encoding codec LegacyJacksonJson
+2023-10-27 11:32:25.010  INFO 9440 --- [main] c.n.d.provider.DiscoveryJerseyProvider   : Using JSON decoding codec LegacyJacksonJson
+2023-10-27 11:32:25.117  INFO 9440 --- [main] c.n.d.provider.DiscoveryJerseyProvider   : Using XML encoding codec XStreamXml
+2023-10-27 11:32:25.118  INFO 9440 --- [main] c.n.d.provider.DiscoveryJerseyProvider   : Using XML decoding codec XStreamXml
+2023-10-27 11:32:25.245  INFO 9440 --- [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2023-10-27 11:32:25.329  INFO 9440 --- [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2023-10-27 11:32:25.329  INFO 9440 --- [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2023-10-27 11:32:25.329  INFO 9440 --- [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2023-10-27 11:32:25.329  INFO 9440 --- [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2023-10-27 11:32:25.329  INFO 9440 --- [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2023-10-27 11:32:25.329  INFO 9440 --- [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2023-10-27 11:32:25.329  INFO 9440 --- [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2023-10-27 11:32:25.440  INFO 9440 --- [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2023-10-27 11:32:25.442  INFO 9440 --- [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2023-10-27 11:32:25.443  INFO 9440 --- [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2023-10-27 11:32:25.446  INFO 9440 --- [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1698373945445 with initial instances count: 3
+2023-10-27 11:32:25.448  INFO 9440 --- [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application MSA-SERVICE-COFFEE-STATUS with eureka with status UP
+2023-10-27 11:32:25.449  INFO 9440 --- [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1698373945449, current=UP, previous=STARTING]
+2023-10-27 11:32:25.450  INFO 9440 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Context refreshed
+2023-10-27 11:32:25.451  INFO 9440 --- [DiscoveryClient-InstanceInfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_MSA-SERVICE-COFFEE-STATUS/192.168.179.1: registering service...
+2023-10-27 11:32:25.466  INFO 9440 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+2023-10-27 11:32:25.492  INFO 9440 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+2023-10-27 11:32:25.494  INFO 9440 --- [DiscoveryClient-InstanceInfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_MSA-SERVICE-COFFEE-STATUS/192.168.179.1 - registration status: 204
+2023-10-27 11:32:25.570  INFO 9440 --- [main] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2023-10-27 11:32:25.592  INFO 9440 --- [main] o.s.a.r.c.CachingConnectionFactory       : Created new connection: rabbitConnectionFactory#62ba3045:0/SimpleConnection@497d9489 [delegate=amqp://guest@127.0.0.1:5672/, localPort= 61111]
+2023-10-27 11:32:25.668  INFO 9440 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8083 (http) with context path ''
+2023-10-27 11:32:25.669  INFO 9440 --- [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8083
+2023-10-27 11:32:25.672  INFO 9440 --- [main] c.h.msa.status.MicroServiceApplication   : Started MicroServiceApplication in 9.041 seconds (JVM running for 9.777)
+2023-10-27 11:35:09.802  INFO 18408 --- [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-10-27 11:35:09.802  INFO 18408 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2023-10-27 11:35:09.803 DEBUG 18408 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2023-10-27 11:35:09.816 DEBUG 18408 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2023-10-27 11:35:09.816  INFO 18408 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 14 ms
+2023-10-27 11:35:09.823 DEBUG 18408 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/swagger-ui.html", parameters={}
+2023-10-27 11:35:09.829 DEBUG 18408 --- [http-nio-8081-exec-1] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/", "classpath:/resources/", "classpath:/static/", "classpath:/public/", "/"]
+2023-10-27 11:35:09.841 DEBUG 18408 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:35:09.854 DEBUG 18408 --- [http-nio-8081-exec-6] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/springfox.css?v=2.9.2", parameters={masked}
+2023-10-27 11:35:09.856 DEBUG 18408 --- [http-nio-8081-exec-6] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:35:09.859 DEBUG 18408 --- [http-nio-8081-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:35:09.862 DEBUG 18408 --- [http-nio-8081-exec-3] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/swagger-ui.css?v=2.9.2", parameters={masked}
+2023-10-27 11:35:09.863 DEBUG 18408 --- [http-nio-8081-exec-5] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/swagger-ui-standalone-preset.js?v=2.9.2", parameters={masked}
+2023-10-27 11:35:09.863 DEBUG 18408 --- [http-nio-8081-exec-4] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/swagger-ui-bundle.js?v=2.9.2", parameters={masked}
+2023-10-27 11:35:09.863 DEBUG 18408 --- [http-nio-8081-exec-8] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/springfox.js?v=2.9.2", parameters={masked}
+2023-10-27 11:35:09.863 DEBUG 18408 --- [http-nio-8081-exec-3] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:35:09.864 DEBUG 18408 --- [http-nio-8081-exec-5] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:35:09.864 DEBUG 18408 --- [http-nio-8081-exec-8] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:35:09.864 DEBUG 18408 --- [http-nio-8081-exec-4] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:35:09.975 DEBUG 18408 --- [http-nio-8081-exec-3] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:35:10.028 DEBUG 18408 --- [http-nio-8081-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:35:10.153 DEBUG 18408 --- [http-nio-8081-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:35:10.194 DEBUG 18408 --- [http-nio-8081-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:35:10.311 DEBUG 18408 --- [http-nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : GET "/swagger-resources/configuration/ui", parameters={}
+2023-10-27 11:35:10.313 DEBUG 18408 --- [http-nio-8081-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to public org.springframework.http.ResponseEntity<springfox.documentation.swagger.web.UiConfiguration> springfox.documentation.swagger.web.ApiResourceController.uiConfiguration()
+2023-10-27 11:35:10.313 DEBUG 18408 --- [http-nio-8081-exec-10] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/favicon-32x32.png?v=2.9.2", parameters={masked}
+2023-10-27 11:35:10.313 DEBUG 18408 --- [http-nio-8081-exec-10] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:35:10.318 DEBUG 18408 --- [http-nio-8081-exec-10] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:35:10.336 DEBUG 18408 --- [http-nio-8081-exec-2] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [application/json] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-10-27 11:35:10.371 DEBUG 18408 --- [http-nio-8081-exec-2] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [springfox.documentation.swagger.web.UiConfiguration@3e525a3b]
+2023-10-27 11:35:10.373 DEBUG 18408 --- [http-nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:35:10.376 DEBUG 18408 --- [http-nio-8081-exec-9] o.s.web.servlet.DispatcherServlet        : GET "/swagger-resources/configuration/security", parameters={}
+2023-10-27 11:35:10.377 DEBUG 18408 --- [http-nio-8081-exec-9] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to public org.springframework.http.ResponseEntity<springfox.documentation.swagger.web.SecurityConfiguration> springfox.documentation.swagger.web.ApiResourceController.securityConfiguration()
+2023-10-27 11:35:10.380 DEBUG 18408 --- [http-nio-8081-exec-9] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [application/json] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-10-27 11:35:10.381 DEBUG 18408 --- [http-nio-8081-exec-9] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [springfox.documentation.swagger.web.SecurityConfiguration@12c3ae90]
+2023-10-27 11:35:10.381 DEBUG 18408 --- [http-nio-8081-exec-9] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:35:10.383 DEBUG 18408 --- [http-nio-8081-exec-7] o.s.web.servlet.DispatcherServlet        : GET "/swagger-resources", parameters={}
+2023-10-27 11:35:10.384 DEBUG 18408 --- [http-nio-8081-exec-7] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to public org.springframework.http.ResponseEntity<java.util.List<springfox.documentation.swagger.web.SwaggerResource>> springfox.documentation.swagger.web.ApiResourceController.swaggerResources()
+2023-10-27 11:35:10.385 DEBUG 18408 --- [http-nio-8081-exec-7] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [application/json] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-10-27 11:35:10.386 DEBUG 18408 --- [http-nio-8081-exec-7] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [[springfox.documentation.swagger.web.SwaggerResource@bf1eab2]]
+2023-10-27 11:35:10.387 DEBUG 18408 --- [http-nio-8081-exec-7] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:35:10.408 DEBUG 18408 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/v2/api-docs", parameters={}
+2023-10-27 11:35:10.408 DEBUG 18408 --- [http-nio-8081-exec-6] o.s.web.servlet.DispatcherServlet        : GET "/", parameters={}
+2023-10-27 11:35:10.409 DEBUG 18408 --- [http-nio-8081-exec-6] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/", "classpath:/resources/", "classpath:/static/", "classpath:/public/", "/"]
+2023-10-27 11:35:10.410 DEBUG 18408 --- [http-nio-8081-exec-6] o.s.w.s.r.ResourceHttpRequestHandler     : Resource not found
+2023-10-27 11:35:10.410 DEBUG 18408 --- [http-nio-8081-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 404 NOT_FOUND
+2023-10-27 11:35:10.413 DEBUG 18408 --- [http-nio-8081-exec-6] o.s.web.servlet.DispatcherServlet        : "ERROR" dispatch for GET "/error", parameters={}
+2023-10-27 11:35:10.414 DEBUG 18408 --- [http-nio-8081-exec-6] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to public org.springframework.http.ResponseEntity<java.util.Map<java.lang.String, java.lang.Object>> org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController.error(javax.servlet.http.HttpServletRequest)
+2023-10-27 11:35:10.417 DEBUG 18408 --- [http-nio-8081-exec-6] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-10-27 11:35:10.417 DEBUG 18408 --- [http-nio-8081-exec-6] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [{timestamp=Fri Oct 27 11:35:10 KST 2023, status=404, error=Not Found, message=No message available,  (truncated)...]
+2023-10-27 11:35:10.420 DEBUG 18408 --- [http-nio-8081-exec-6] o.s.web.servlet.DispatcherServlet        : Exiting from "ERROR" dispatch, status 404
+2023-10-27 11:35:10.486 DEBUG 18408 --- [http-nio-8081-exec-3] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/fonts/titillium-web-v6-latin-700.woff2", parameters={}
+2023-10-27 11:35:10.487 DEBUG 18408 --- [http-nio-8081-exec-3] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:35:10.488 DEBUG 18408 --- [http-nio-8081-exec-8] o.s.web.servlet.DispatcherServlet        : GET "/csrf", parameters={}
+2023-10-27 11:35:10.488 DEBUG 18408 --- [http-nio-8081-exec-8] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/", "classpath:/resources/", "classpath:/static/", "classpath:/public/", "/"]
+2023-10-27 11:35:10.501 DEBUG 18408 --- [http-nio-8081-exec-8] o.s.w.s.r.ResourceHttpRequestHandler     : Resource not found
+2023-10-27 11:35:10.502 DEBUG 18408 --- [http-nio-8081-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 404 NOT_FOUND
+2023-10-27 11:35:10.502 DEBUG 18408 --- [http-nio-8081-exec-3] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:35:10.502 DEBUG 18408 --- [http-nio-8081-exec-8] o.s.web.servlet.DispatcherServlet        : "ERROR" dispatch for GET "/error", parameters={}
+2023-10-27 11:35:10.502 DEBUG 18408 --- [http-nio-8081-exec-8] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to public org.springframework.http.ResponseEntity<java.util.Map<java.lang.String, java.lang.Object>> org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController.error(javax.servlet.http.HttpServletRequest)
+2023-10-27 11:35:10.503 DEBUG 18408 --- [http-nio-8081-exec-8] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-10-27 11:35:10.503 DEBUG 18408 --- [http-nio-8081-exec-8] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [{timestamp=Fri Oct 27 11:35:10 KST 2023, status=404, error=Not Found, message=No message available,  (truncated)...]
+2023-10-27 11:35:10.504 DEBUG 18408 --- [http-nio-8081-exec-8] o.s.web.servlet.DispatcherServlet        : Exiting from "ERROR" dispatch, status 404
+2023-10-27 11:35:10.566 DEBUG 18408 --- [http-nio-8081-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [application/json, */*] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-10-27 11:35:10.566 DEBUG 18408 --- [http-nio-8081-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [springfox.documentation.spring.web.json.Json@84c5b6b]
+2023-10-27 11:35:10.566 DEBUG 18408 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:35:10.867 DEBUG 18408 --- [http-nio-8081-exec-5] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/fonts/open-sans-v15-latin-700.woff2", parameters={}
+2023-10-27 11:35:10.867 DEBUG 18408 --- [http-nio-8081-exec-10] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/fonts/open-sans-v15-latin-regular.woff2", parameters={}
+2023-10-27 11:35:10.867 DEBUG 18408 --- [http-nio-8081-exec-4] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/fonts/source-code-pro-v7-latin-300.woff2", parameters={}
+2023-10-27 11:35:10.867 DEBUG 18408 --- [http-nio-8081-exec-5] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:35:10.867 DEBUG 18408 --- [http-nio-8081-exec-4] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:35:10.867 DEBUG 18408 --- [http-nio-8081-exec-10] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:35:10.874 DEBUG 18408 --- [http-nio-8081-exec-10] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:35:10.874 DEBUG 18408 --- [http-nio-8081-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:35:10.875 DEBUG 18408 --- [http-nio-8081-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:35:37.221 DEBUG 18408 --- [http-nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/fonts/source-code-pro-v7-latin-600.woff2", parameters={}
+2023-10-27 11:35:37.222 DEBUG 18408 --- [http-nio-8081-exec-2] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:35:37.234 DEBUG 18408 --- [http-nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:35:41.488 DEBUG 18408 --- [http-nio-8081-exec-9] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/fonts/titillium-web-v6-latin-regular.woff2", parameters={}
+2023-10-27 11:35:41.489 DEBUG 18408 --- [http-nio-8081-exec-9] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:35:41.491 DEBUG 18408 --- [http-nio-8081-exec-9] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:36:13.682 DEBUG 18408 --- [http-nio-8081-exec-8] o.s.web.servlet.DispatcherServlet        : GET "/h2-console", parameters={}
+2023-10-27 11:36:13.683 DEBUG 18408 --- [http-nio-8081-exec-8] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/", "classpath:/resources/", "classpath:/static/", "classpath:/public/", "/"]
+2023-10-27 11:36:13.685 DEBUG 18408 --- [http-nio-8081-exec-8] o.s.w.s.r.ResourceHttpRequestHandler     : Resource not found
+2023-10-27 11:36:13.686 DEBUG 18408 --- [http-nio-8081-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 404 NOT_FOUND
+2023-10-27 11:36:13.686 DEBUG 18408 --- [http-nio-8081-exec-8] o.s.web.servlet.DispatcherServlet        : "ERROR" dispatch for GET "/error", parameters={}
+2023-10-27 11:36:13.687 DEBUG 18408 --- [http-nio-8081-exec-8] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to public org.springframework.web.servlet.ModelAndView org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController.errorHtml(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)
+2023-10-27 11:36:13.698 DEBUG 18408 --- [http-nio-8081-exec-8] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, text/html;q=0.8]
+2023-10-27 11:36:13.726 DEBUG 18408 --- [http-nio-8081-exec-8] o.s.web.servlet.DispatcherServlet        : Exiting from "ERROR" dispatch, status 404
+2023-10-27 11:36:34.127  INFO 9324 --- [AsyncResolver-bootstrap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2023-10-27 11:36:53.979  INFO 18408 --- [AsyncResolver-bootstrap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2023-10-27 11:37:10.030  INFO 19276 --- [AsyncResolver-bootstrap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2023-10-27 11:37:25.346  INFO 9440 --- [AsyncResolver-bootstrap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2023-10-27 11:37:53.085 DEBUG 18408 --- [http-nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : POST "/api/v1/member", parameters={}
+2023-10-27 11:37:53.085 DEBUG 18408 --- [http-nio-8081-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to public org.springframework.http.ResponseEntity<com.hoony.msa.member.system.common.ResponseVO> com.hoony.msa.member.springboot.rest.UserController.addUser(com.hoony.msa.member.domain.vo.UserVO) throws java.lang.Exception
+2023-10-27 11:37:53.089 DEBUG 18408 --- [http-nio-8081-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [com.hoony.msa.member.domain.vo.UserVO@2a27283b]
+2023-10-27 11:37:53.197 DEBUG 18408 --- [http-nio-8081-exec-2] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-10-27 11:37:53.197 DEBUG 18408 --- [http-nio-8081-exec-2] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.hoony.msa.member.system.common.ResponseVO@7ec6845a]
+2023-10-27 11:37:53.198 DEBUG 18408 --- [http-nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:37:53.216 DEBUG 18408 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/fonts/titillium-web-v6-latin-600.woff2", parameters={}
+2023-10-27 11:37:53.217 DEBUG 18408 --- [http-nio-8081-exec-1] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:37:53.218 DEBUG 18408 --- [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:38:28.405 DEBUG 18408 --- [http-nio-8081-exec-7] o.s.web.servlet.DispatcherServlet        : GET "/api/v1/member", parameters={}
+2023-10-27 11:38:28.406 DEBUG 18408 --- [http-nio-8081-exec-7] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to public org.springframework.http.ResponseEntity<com.hoony.msa.member.system.common.ResponseVO> com.hoony.msa.member.springboot.rest.UserController.getAllUser()
+2023-10-27 11:38:28.442  INFO 18408 --- [http-nio-8081-exec-7] o.h.h.i.QueryTranslatorFactoryInitiator  : HHH000397: Using ASTQueryTranslatorFactory
+2023-10-27 11:38:28.563 DEBUG 18408 --- [http-nio-8081-exec-7] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-10-27 11:38:28.563 DEBUG 18408 --- [http-nio-8081-exec-7] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.hoony.msa.member.system.common.ResponseVO@6861baa9]
+2023-10-27 11:38:28.564 DEBUG 18408 --- [http-nio-8081-exec-7] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:39:23.205 DEBUG 19276 --- [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/swagger-ui.html", parameters={}
+2023-10-27 11:39:23.211 DEBUG 19276 --- [http-nio-8082-exec-1] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/", "classpath:/resources/", "classpath:/static/", "classpath:/public/", "/"]
+2023-10-27 11:39:23.224 DEBUG 19276 --- [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:39:23.238 DEBUG 19276 --- [http-nio-8082-exec-4] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/springfox.css?v=2.9.2", parameters={masked}
+2023-10-27 11:39:23.240 DEBUG 19276 --- [http-nio-8082-exec-4] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:39:23.243 DEBUG 19276 --- [http-nio-8082-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:39:23.246 DEBUG 19276 --- [http-nio-8082-exec-3] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/swagger-ui.css?v=2.9.2", parameters={masked}
+2023-10-27 11:39:23.247 DEBUG 19276 --- [http-nio-8082-exec-8] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/swagger-ui-bundle.js?v=2.9.2", parameters={masked}
+2023-10-27 11:39:23.247 DEBUG 19276 --- [http-nio-8082-exec-6] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/springfox.js?v=2.9.2", parameters={masked}
+2023-10-27 11:39:23.247 DEBUG 19276 --- [http-nio-8082-exec-5] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/swagger-ui-standalone-preset.js?v=2.9.2", parameters={masked}
+2023-10-27 11:39:23.248 DEBUG 19276 --- [http-nio-8082-exec-3] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:39:23.248 DEBUG 19276 --- [http-nio-8082-exec-6] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:39:23.248 DEBUG 19276 --- [http-nio-8082-exec-8] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:39:23.248 DEBUG 19276 --- [http-nio-8082-exec-5] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:39:23.251 DEBUG 19276 --- [http-nio-8082-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:39:23.251 DEBUG 19276 --- [http-nio-8082-exec-3] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:39:23.259 DEBUG 19276 --- [http-nio-8082-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:39:23.272 DEBUG 19276 --- [http-nio-8082-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:39:23.450 DEBUG 19276 --- [http-nio-8082-exec-7] o.s.web.servlet.DispatcherServlet        : GET "/swagger-resources/configuration/ui", parameters={}
+2023-10-27 11:39:23.451 DEBUG 19276 --- [http-nio-8082-exec-9] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/favicon-32x32.png?v=2.9.2", parameters={masked}
+2023-10-27 11:39:23.453 DEBUG 19276 --- [http-nio-8082-exec-9] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:39:23.456 DEBUG 19276 --- [http-nio-8082-exec-7] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to public org.springframework.http.ResponseEntity<springfox.documentation.swagger.web.UiConfiguration> springfox.documentation.swagger.web.ApiResourceController.uiConfiguration()
+2023-10-27 11:39:23.460 DEBUG 19276 --- [http-nio-8082-exec-9] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:39:23.487 DEBUG 19276 --- [http-nio-8082-exec-7] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [application/json] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-10-27 11:39:23.487 DEBUG 19276 --- [http-nio-8082-exec-7] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [springfox.documentation.swagger.web.UiConfiguration@201031b0]
+2023-10-27 11:39:23.490 DEBUG 19276 --- [http-nio-8082-exec-7] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:39:23.522 DEBUG 19276 --- [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : GET "/swagger-resources/configuration/security", parameters={}
+2023-10-27 11:39:23.523 DEBUG 19276 --- [http-nio-8082-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to public org.springframework.http.ResponseEntity<springfox.documentation.swagger.web.SecurityConfiguration> springfox.documentation.swagger.web.ApiResourceController.securityConfiguration()
+2023-10-27 11:39:23.526 DEBUG 19276 --- [http-nio-8082-exec-2] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [application/json] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-10-27 11:39:23.526 DEBUG 19276 --- [http-nio-8082-exec-2] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [springfox.documentation.swagger.web.SecurityConfiguration@54cc3173]
+2023-10-27 11:39:23.527 DEBUG 19276 --- [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:39:23.529 DEBUG 19276 --- [http-nio-8082-exec-10] o.s.web.servlet.DispatcherServlet        : GET "/swagger-resources", parameters={}
+2023-10-27 11:39:23.530 DEBUG 19276 --- [http-nio-8082-exec-10] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to public org.springframework.http.ResponseEntity<java.util.List<springfox.documentation.swagger.web.SwaggerResource>> springfox.documentation.swagger.web.ApiResourceController.swaggerResources()
+2023-10-27 11:39:23.530 DEBUG 19276 --- [http-nio-8082-exec-10] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [application/json] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-10-27 11:39:23.530 DEBUG 19276 --- [http-nio-8082-exec-10] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [[springfox.documentation.swagger.web.SwaggerResource@223bd986]]
+2023-10-27 11:39:23.531 DEBUG 19276 --- [http-nio-8082-exec-10] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:39:23.552 DEBUG 19276 --- [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/v2/api-docs", parameters={}
+2023-10-27 11:39:23.560 DEBUG 19276 --- [http-nio-8082-exec-4] o.s.web.servlet.DispatcherServlet        : GET "/", parameters={}
+2023-10-27 11:39:23.560 DEBUG 19276 --- [http-nio-8082-exec-4] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/", "classpath:/resources/", "classpath:/static/", "classpath:/public/", "/"]
+2023-10-27 11:39:23.561 DEBUG 19276 --- [http-nio-8082-exec-4] o.s.w.s.r.ResourceHttpRequestHandler     : Resource not found
+2023-10-27 11:39:23.561 DEBUG 19276 --- [http-nio-8082-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 404 NOT_FOUND
+2023-10-27 11:39:23.564 DEBUG 19276 --- [http-nio-8082-exec-4] o.s.web.servlet.DispatcherServlet        : "ERROR" dispatch for GET "/error", parameters={}
+2023-10-27 11:39:23.564 DEBUG 19276 --- [http-nio-8082-exec-4] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to public org.springframework.http.ResponseEntity<java.util.Map<java.lang.String, java.lang.Object>> org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController.error(javax.servlet.http.HttpServletRequest)
+2023-10-27 11:39:23.565 DEBUG 19276 --- [http-nio-8082-exec-4] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-10-27 11:39:23.565 DEBUG 19276 --- [http-nio-8082-exec-4] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [{timestamp=Fri Oct 27 11:39:23 KST 2023, status=404, error=Not Found, message=No message available,  (truncated)...]
+2023-10-27 11:39:23.567 DEBUG 19276 --- [http-nio-8082-exec-4] o.s.web.servlet.DispatcherServlet        : Exiting from "ERROR" dispatch, status 404
+2023-10-27 11:39:23.577 DEBUG 19276 --- [http-nio-8082-exec-6] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/fonts/titillium-web-v6-latin-700.woff2", parameters={}
+2023-10-27 11:39:23.577 DEBUG 19276 --- [http-nio-8082-exec-6] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:39:23.577 DEBUG 19276 --- [http-nio-8082-exec-3] o.s.web.servlet.DispatcherServlet        : GET "/csrf", parameters={}
+2023-10-27 11:39:23.578 DEBUG 19276 --- [http-nio-8082-exec-3] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/", "classpath:/resources/", "classpath:/static/", "classpath:/public/", "/"]
+2023-10-27 11:39:23.579 DEBUG 19276 --- [http-nio-8082-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:39:23.580 DEBUG 19276 --- [http-nio-8082-exec-3] o.s.w.s.r.ResourceHttpRequestHandler     : Resource not found
+2023-10-27 11:39:23.580 DEBUG 19276 --- [http-nio-8082-exec-3] o.s.web.servlet.DispatcherServlet        : Completed 404 NOT_FOUND
+2023-10-27 11:39:23.580 DEBUG 19276 --- [http-nio-8082-exec-3] o.s.web.servlet.DispatcherServlet        : "ERROR" dispatch for GET "/error", parameters={}
+2023-10-27 11:39:23.580 DEBUG 19276 --- [http-nio-8082-exec-3] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to public org.springframework.http.ResponseEntity<java.util.Map<java.lang.String, java.lang.Object>> org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController.error(javax.servlet.http.HttpServletRequest)
+2023-10-27 11:39:23.581 DEBUG 19276 --- [http-nio-8082-exec-3] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-10-27 11:39:23.581 DEBUG 19276 --- [http-nio-8082-exec-3] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [{timestamp=Fri Oct 27 11:39:23 KST 2023, status=404, error=Not Found, message=No message available,  (truncated)...]
+2023-10-27 11:39:23.581 DEBUG 19276 --- [http-nio-8082-exec-3] o.s.web.servlet.DispatcherServlet        : Exiting from "ERROR" dispatch, status 404
+2023-10-27 11:39:23.608 DEBUG 19276 --- [http-nio-8082-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [application/json, */*] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-10-27 11:39:23.609 DEBUG 19276 --- [http-nio-8082-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [springfox.documentation.spring.web.json.Json@1143ca53]
+2023-10-27 11:39:23.609 DEBUG 19276 --- [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:39:23.706 DEBUG 19276 --- [http-nio-8082-exec-5] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/fonts/open-sans-v15-latin-700.woff2", parameters={}
+2023-10-27 11:39:23.706 DEBUG 19276 --- [http-nio-8082-exec-9] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/fonts/open-sans-v15-latin-regular.woff2", parameters={}
+2023-10-27 11:39:23.707 DEBUG 19276 --- [http-nio-8082-exec-5] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:39:23.707 DEBUG 19276 --- [http-nio-8082-exec-9] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:39:23.708 DEBUG 19276 --- [http-nio-8082-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:39:23.708 DEBUG 19276 --- [http-nio-8082-exec-9] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:39:23.736 DEBUG 19276 --- [http-nio-8082-exec-8] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/fonts/source-code-pro-v7-latin-300.woff2", parameters={}
+2023-10-27 11:39:23.737 DEBUG 19276 --- [http-nio-8082-exec-8] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:39:23.738 DEBUG 19276 --- [http-nio-8082-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:39:32.345 DEBUG 19276 --- [http-nio-8082-exec-7] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/fonts/source-code-pro-v7-latin-600.woff2", parameters={}
+2023-10-27 11:39:32.346 DEBUG 19276 --- [http-nio-8082-exec-7] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:39:32.348 DEBUG 19276 --- [http-nio-8082-exec-7] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:39:33.673 DEBUG 19276 --- [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/fonts/titillium-web-v6-latin-regular.woff2", parameters={}
+2023-10-27 11:39:33.673 DEBUG 19276 --- [http-nio-8082-exec-2] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:39:33.675 DEBUG 19276 --- [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:40:55.124 DEBUG 19276 --- [http-nio-8082-exec-9] o.s.web.servlet.DispatcherServlet        : POST "/api/v1/order", parameters={}
+2023-10-27 11:40:55.124 DEBUG 19276 --- [http-nio-8082-exec-9] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to public org.springframework.http.ResponseEntity<com.hoony.msa.order.system.common.ResponseVO> com.hoony.msa.order.springboot.rest.OrderController.addOrder(com.hoony.msa.order.domain.vo.OrderVO) throws java.lang.Exception
+2023-10-27 11:40:55.128 DEBUG 19276 --- [http-nio-8082-exec-9] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [com.hoony.msa.order.domain.vo.OrderVO@428b3895]
+2023-10-27 11:40:55.638  INFO 19276 --- [hystrix-msa-service-coffee-member-1] c.netflix.config.ChainedDynamicProperty  : Flipping property: msa-service-coffee-member.ribbon.ActiveConnectionsLimit to use NEXT property: niws.loadbalancer.availabilityFilteringRule.activeConnectionsLimit = 2147483647
+2023-10-27 11:40:55.647  INFO 19276 --- [hystrix-msa-service-coffee-member-1] c.n.u.concurrent.ShutdownEnabledTimer    : Shutdown hook installed for: NFLoadBalancer-PingTimer-msa-service-coffee-member
+2023-10-27 11:40:55.648  INFO 19276 --- [hystrix-msa-service-coffee-member-1] c.netflix.loadbalancer.BaseLoadBalancer  : Client: msa-service-coffee-member instantiated a LoadBalancer: DynamicServerListLoadBalancer:{NFLoadBalancer:name=msa-service-coffee-member,current list of Servers=[],Load balancer stats=Zone stats: {},Server stats: []}ServerList:null
+2023-10-27 11:40:55.652  INFO 19276 --- [hystrix-msa-service-coffee-member-1] c.n.l.DynamicServerListLoadBalancer      : Using serverListUpdater PollingServerListUpdater
+2023-10-27 11:40:55.671  INFO 19276 --- [hystrix-msa-service-coffee-member-1] c.netflix.config.ChainedDynamicProperty  : Flipping property: msa-service-coffee-member.ribbon.ActiveConnectionsLimit to use NEXT property: niws.loadbalancer.availabilityFilteringRule.activeConnectionsLimit = 2147483647
+2023-10-27 11:40:55.671  INFO 19276 --- [hystrix-msa-service-coffee-member-1] c.n.l.DynamicServerListLoadBalancer      : DynamicServerListLoadBalancer for client msa-service-coffee-member initialized: DynamicServerListLoadBalancer:{NFLoadBalancer:name=msa-service-coffee-member,current list of Servers=[192.168.179.1:8081],Load balancer stats=Zone stats: {defaultzone=[Zone:defaultzone;	Instance count:1;	Active connections count: 0;	Circuit breaker tripped count: 0;	Active connections per server: 0.0;]
+},Server stats: [[Server:192.168.179.1:8081;	Zone:defaultZone;	Total Requests:0;	Successive connection failure:0;	Total blackout seconds:0;	Last connection made:Thu Jan 01 09:00:00 KST 1970;	First connection made: Thu Jan 01 09:00:00 KST 1970;	Active Connections:0;	total failure count in last (1000) msecs:0;	average resp time:0.0;	90 percentile resp time:0.0;	95 percentile resp time:0.0;	min resp time:0.0;	max resp time:0.0;	stddev resp time:0.0]
+]}ServerList:org.springframework.cloud.netflix.ribbon.eureka.DomainExtractingServerList@2708ff41
+2023-10-27 11:40:55.761 DEBUG 18408 --- [http-nio-8081-exec-6] o.s.web.servlet.DispatcherServlet        : GET "/api/v1/member/4f3479bc-df66-45d4-871d-8041e8971d7a", parameters={}
+2023-10-27 11:40:55.762 DEBUG 18408 --- [http-nio-8081-exec-6] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to public java.lang.String com.hoony.msa.member.springboot.rest.UserController.getUseById(java.lang.String)
+2023-10-27 11:40:55.785 DEBUG 18408 --- [http-nio-8081-exec-6] m.m.a.RequestResponseBodyMethodProcessor : Using 'text/plain', given [*/*] and supported [text/plain, */*, text/plain, */*, application/json, application/*+json, application/json, application/*+json]
+2023-10-27 11:40:55.785 DEBUG 18408 --- [http-nio-8081-exec-6] m.m.a.RequestResponseBodyMethodProcessor : Writing ["string"]
+2023-10-27 11:40:55.785 DEBUG 18408 --- [http-nio-8081-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:40:55.794 DEBUG 19276 --- [hystrix-msa-service-coffee-member-1] o.s.w.c.HttpMessageConverterExtractor    : Reading to [java.lang.String] as "text/plain;charset=UTF-8"
+2023-10-27 11:40:55.798 DEBUG 19276 --- [http-nio-8082-exec-9] c.h.m.o.springboot.rest.OrderController  : Member 조회 getUseById : 결과 userName ===> string
+2023-10-27 11:40:55.872 DEBUG 19276 --- [http-nio-8082-exec-9] c.h.m.order.system.queue.RabbitMQSender  : RabbitMQSender RabbitMQ Message is sended : ===>  com.hoony.msa.order.system.queue.RabbitMQMessage@943a0cc
+2023-10-27 11:40:55.873 DEBUG 19276 --- [http-nio-8082-exec-9] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-10-27 11:40:55.873 DEBUG 19276 --- [http-nio-8082-exec-9] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.hoony.msa.order.system.common.ResponseVO@7958d73a]
+2023-10-27 11:40:55.875 DEBUG 19276 --- [http-nio-8082-exec-9] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:40:55.895 DEBUG 19276 --- [http-nio-8082-exec-5] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/fonts/titillium-web-v6-latin-600.woff2", parameters={}
+2023-10-27 11:40:55.896 DEBUG 19276 --- [http-nio-8082-exec-5] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:40:55.897 DEBUG 19276 --- [http-nio-8082-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:40:55.991 DEBUG 9440 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-3] c.h.m.s.system.queue.RabbitMQReceiver    : Queue Message from Sender : resultStatusVO is ==> com.hoony.msa.status.domain.vo.StatusVO@757524e6
+2023-10-27 11:40:56.669  INFO 19276 --- [PollingServerListUpdater-0] c.netflix.config.ChainedDynamicProperty  : Flipping property: msa-service-coffee-member.ribbon.ActiveConnectionsLimit to use NEXT property: niws.loadbalancer.availabilityFilteringRule.activeConnectionsLimit = 2147483647
+2023-10-27 11:41:12.595 DEBUG 19276 --- [http-nio-8082-exec-8] o.s.web.servlet.DispatcherServlet        : GET "/api/v1/order", parameters={}
+2023-10-27 11:41:12.595 DEBUG 19276 --- [http-nio-8082-exec-8] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to public org.springframework.http.ResponseEntity<com.hoony.msa.order.system.common.ResponseVO> com.hoony.msa.order.springboot.rest.OrderController.getAllOrder()
+2023-10-27 11:41:12.596 DEBUG 19276 --- [http-nio-8082-exec-8] c.h.m.o.springboot.rest.OrderController  : ############# propery_owner : local property local ####################
+2023-10-27 11:41:12.612  INFO 19276 --- [http-nio-8082-exec-8] o.h.h.i.QueryTranslatorFactoryInitiator  : HHH000397: Using ASTQueryTranslatorFactory
+2023-10-27 11:41:12.680 DEBUG 19276 --- [http-nio-8082-exec-8] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-10-27 11:41:12.680 DEBUG 19276 --- [http-nio-8082-exec-8] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.hoony.msa.order.system.common.ResponseVO@2a9cd17c]
+2023-10-27 11:41:12.681 DEBUG 19276 --- [http-nio-8082-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:41:34.135  INFO 9324 --- [AsyncResolver-bootstrap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2023-10-27 11:41:53.993  INFO 18408 --- [AsyncResolver-bootstrap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2023-10-27 11:42:10.037  INFO 19276 --- [AsyncResolver-bootstrap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2023-10-27 11:42:25.349  INFO 9440 --- [AsyncResolver-bootstrap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2023-10-27 11:42:41.644 DEBUG 19276 --- [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : GET "/hystrix", parameters={}
+2023-10-27 11:42:41.645 DEBUG 19276 --- [http-nio-8082-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to public java.lang.String org.springframework.cloud.netflix.hystrix.dashboard.HystrixDashboardController.home(org.springframework.ui.Model,org.springframework.web.context.request.WebRequest)
+2023-10-27 11:42:41.679 DEBUG 19276 --- [http-nio-8082-exec-2] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, application/signed-exchange;v=b3;q=0.7, */*;q=0.8]
+2023-10-27 11:42:41.679 DEBUG 19276 --- [http-nio-8082-exec-2] o.s.w.s.view.freemarker.FreeMarkerView   : View name 'hystrix/index', model {basePath=/hystrix}
+2023-10-27 11:42:41.680 DEBUG 19276 --- [http-nio-8082-exec-2] o.s.w.s.view.freemarker.FreeMarkerView   : Rendering [hystrix/index.ftl]
+2023-10-27 11:42:41.747 DEBUG 19276 --- [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:42:41.761 DEBUG 19276 --- [http-nio-8082-exec-10] o.s.web.servlet.DispatcherServlet        : GET "/webjars/jquery/2.1.1/jquery.min.js", parameters={}
+2023-10-27 11:42:41.761 DEBUG 19276 --- [http-nio-8082-exec-10] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:42:41.766 DEBUG 19276 --- [http-nio-8082-exec-6] o.s.web.servlet.DispatcherServlet        : GET "/hystrix/images/hystrix-logo.png", parameters={}
+2023-10-27 11:42:41.767 DEBUG 19276 --- [http-nio-8082-exec-6] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/", "classpath:/resources/", "classpath:/static/", "classpath:/public/", "/"]
+2023-10-27 11:42:41.770 DEBUG 19276 --- [http-nio-8082-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:42:41.804 DEBUG 19276 --- [http-nio-8082-exec-10] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:44:00.188 DEBUG 19276 --- [http-nio-8082-exec-9] o.s.web.servlet.DispatcherServlet        : GET "/hystrix/monitor?stream=http%3A%2F%2Flocalhost%3A8082%2Factuator%2Fhystrix.stream", parameters={masked}
+2023-10-27 11:44:00.188 DEBUG 19276 --- [http-nio-8082-exec-9] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to public java.lang.String org.springframework.cloud.netflix.hystrix.dashboard.HystrixDashboardController.monitor(java.lang.String,org.springframework.ui.Model,org.springframework.web.context.request.WebRequest)
+2023-10-27 11:44:00.196 DEBUG 19276 --- [http-nio-8082-exec-9] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, application/signed-exchange;v=b3;q=0.7, */*;q=0.8]
+2023-10-27 11:44:00.197 DEBUG 19276 --- [http-nio-8082-exec-9] o.s.w.s.view.freemarker.FreeMarkerView   : View name 'hystrix/monitor', model {basePath=/hystrix/monitor, contextPath=}
+2023-10-27 11:44:00.197 DEBUG 19276 --- [http-nio-8082-exec-9] o.s.w.s.view.freemarker.FreeMarkerView   : Rendering [hystrix/monitor.ftl]
+2023-10-27 11:44:00.199 DEBUG 19276 --- [http-nio-8082-exec-9] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:44:00.224 DEBUG 19276 --- [http-nio-8082-exec-5] o.s.web.servlet.DispatcherServlet        : GET "/hystrix/css/global.css", parameters={}
+2023-10-27 11:44:00.225 DEBUG 19276 --- [http-nio-8082-exec-5] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/", "classpath:/resources/", "classpath:/static/", "classpath:/public/", "/"]
+2023-10-27 11:44:00.227 DEBUG 19276 --- [http-nio-8082-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:44:00.259 DEBUG 19276 --- [http-nio-8082-exec-8] o.s.web.servlet.DispatcherServlet        : GET "/hystrix/css/monitor.css", parameters={}
+2023-10-27 11:44:00.260 DEBUG 19276 --- [http-nio-8082-exec-7] o.s.web.servlet.DispatcherServlet        : GET "/webjars/d3js/3.4.11/d3.min.js", parameters={}
+2023-10-27 11:44:00.260 DEBUG 19276 --- [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : GET "/hystrix/js/jquery.tinysort.min.js", parameters={}
+2023-10-27 11:44:00.260 DEBUG 19276 --- [http-nio-8082-exec-6] o.s.web.servlet.DispatcherServlet        : GET "/hystrix/js/tmpl.js", parameters={}
+2023-10-27 11:44:00.260 DEBUG 19276 --- [http-nio-8082-exec-6] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/", "classpath:/resources/", "classpath:/static/", "classpath:/public/", "/"]
+2023-10-27 11:44:00.260 DEBUG 19276 --- [http-nio-8082-exec-7] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:44:00.260 DEBUG 19276 --- [http-nio-8082-exec-2] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/", "classpath:/resources/", "classpath:/static/", "classpath:/public/", "/"]
+2023-10-27 11:44:00.260 DEBUG 19276 --- [http-nio-8082-exec-8] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/", "classpath:/resources/", "classpath:/static/", "classpath:/public/", "/"]
+2023-10-27 11:44:00.260 DEBUG 19276 --- [http-nio-8082-exec-10] o.s.web.servlet.DispatcherServlet        : GET "/hystrix/components/hystrixCommand/hystrixCommand.js", parameters={}
+2023-10-27 11:44:00.260 DEBUG 19276 --- [http-nio-8082-exec-10] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/", "classpath:/resources/", "classpath:/static/", "classpath:/public/", "/"]
+2023-10-27 11:44:00.263 DEBUG 19276 --- [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:44:00.263 DEBUG 19276 --- [http-nio-8082-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:44:00.263 DEBUG 19276 --- [http-nio-8082-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:44:00.263 DEBUG 19276 --- [http-nio-8082-exec-10] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:44:00.264 DEBUG 19276 --- [http-nio-8082-exec-7] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:44:00.296 DEBUG 19276 --- [http-nio-8082-exec-4] o.s.web.servlet.DispatcherServlet        : GET "/hystrix/components/hystrixCommand/hystrixCommand.css", parameters={}
+2023-10-27 11:44:00.296 DEBUG 19276 --- [http-nio-8082-exec-3] o.s.web.servlet.DispatcherServlet        : GET "/hystrix/components/hystrixThreadPool/hystrixThreadPool.js", parameters={}
+2023-10-27 11:44:00.296 DEBUG 19276 --- [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/hystrix/components/hystrixThreadPool/hystrixThreadPool.css", parameters={}
+2023-10-27 11:44:00.297 DEBUG 19276 --- [http-nio-8082-exec-4] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/", "classpath:/resources/", "classpath:/static/", "classpath:/public/", "/"]
+2023-10-27 11:44:00.297 DEBUG 19276 --- [http-nio-8082-exec-3] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/", "classpath:/resources/", "classpath:/static/", "classpath:/public/", "/"]
+2023-10-27 11:44:00.297 DEBUG 19276 --- [http-nio-8082-exec-1] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/", "classpath:/resources/", "classpath:/static/", "classpath:/public/", "/"]
+2023-10-27 11:44:00.300 DEBUG 19276 --- [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:44:00.300 DEBUG 19276 --- [http-nio-8082-exec-3] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:44:00.300 DEBUG 19276 --- [http-nio-8082-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:44:00.360 DEBUG 19276 --- [http-nio-8082-exec-9] o.s.web.servlet.DispatcherServlet        : GET "/hystrix/css/resets.css", parameters={}
+2023-10-27 11:44:00.361 DEBUG 19276 --- [http-nio-8082-exec-9] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/", "classpath:/resources/", "classpath:/static/", "classpath:/public/", "/"]
+2023-10-27 11:44:00.363 DEBUG 19276 --- [http-nio-8082-exec-9] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:44:00.424 DEBUG 19276 --- [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : GET "/hystrix/components/hystrixCommand/templates/hystrixCircuitContainer.html", parameters={}
+2023-10-27 11:44:00.424 DEBUG 19276 --- [http-nio-8082-exec-5] o.s.web.servlet.DispatcherServlet        : GET "/hystrix/components/hystrixCommand/templates/hystrixCircuit.html", parameters={}
+2023-10-27 11:44:00.425 DEBUG 19276 --- [http-nio-8082-exec-5] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/", "classpath:/resources/", "classpath:/static/", "classpath:/public/", "/"]
+2023-10-27 11:44:00.425 DEBUG 19276 --- [http-nio-8082-exec-2] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/", "classpath:/resources/", "classpath:/static/", "classpath:/public/", "/"]
+2023-10-27 11:44:00.426 DEBUG 19276 --- [http-nio-8082-exec-6] o.s.web.servlet.DispatcherServlet        : GET "/hystrix/components/hystrixThreadPool/templates/hystrixThreadPoolContainer.html", parameters={}
+2023-10-27 11:44:00.426 DEBUG 19276 --- [http-nio-8082-exec-8] o.s.web.servlet.DispatcherServlet        : GET "/hystrix/components/hystrixThreadPool/templates/hystrixThreadPool.html", parameters={}
+2023-10-27 11:44:00.427 DEBUG 19276 --- [http-nio-8082-exec-8] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/", "classpath:/resources/", "classpath:/static/", "classpath:/public/", "/"]
+2023-10-27 11:44:00.427 DEBUG 19276 --- [http-nio-8082-exec-6] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/", "classpath:/resources/", "classpath:/static/", "classpath:/public/", "/"]
+2023-10-27 11:44:00.428 DEBUG 19276 --- [http-nio-8082-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:44:00.428 DEBUG 19276 --- [http-nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:44:00.429 DEBUG 19276 --- [http-nio-8082-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:44:00.429 DEBUG 19276 --- [http-nio-8082-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:44:00.449 DEBUG 19276 --- [http-nio-8082-exec-10] o.s.web.servlet.DispatcherServlet        : GET "/hystrix/images/hystrix-logo-tagline-tiny.png", parameters={}
+2023-10-27 11:44:00.449 DEBUG 19276 --- [http-nio-8082-exec-10] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/", "classpath:/resources/", "classpath:/static/", "classpath:/public/", "/"]
+2023-10-27 11:44:00.451 DEBUG 19276 --- [http-nio-8082-exec-10] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:44:00.670  INFO 19276 --- [http-nio-8082-exec-3] ashboardConfiguration$ProxyStreamServlet : 
+
+Proxy opening connection to: http://localhost:8082/actuator/hystrix.stream
+
+
+2023-10-27 11:44:00.670  INFO 19276 --- [http-nio-8082-exec-7] ashboardConfiguration$ProxyStreamServlet : 
+
+Proxy opening connection to: http://localhost:8082/actuator/hystrix.stream
+
+
+2023-10-27 11:45:59.748 DEBUG 19276 --- [http-nio-8082-exec-10] o.s.web.servlet.DispatcherServlet        : GET "/hystrix/monitor?stream=http%3A%2F%2Flocalhost%3A8082%2Factuator%2Fhystrix.stream", parameters={masked}
+2023-10-27 11:45:59.749 DEBUG 19276 --- [http-nio-8082-exec-10] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to public java.lang.String org.springframework.cloud.netflix.hystrix.dashboard.HystrixDashboardController.monitor(java.lang.String,org.springframework.ui.Model,org.springframework.web.context.request.WebRequest)
+2023-10-27 11:45:59.752 DEBUG 19276 --- [http-nio-8082-exec-10] o.s.w.s.v.ContentNegotiatingViewResolver : Selected 'text/html' given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, application/signed-exchange;v=b3;q=0.7, */*;q=0.8]
+2023-10-27 11:45:59.752 DEBUG 19276 --- [http-nio-8082-exec-10] o.s.w.s.view.freemarker.FreeMarkerView   : View name 'hystrix/monitor', model {basePath=/hystrix/monitor, contextPath=}
+2023-10-27 11:45:59.753 DEBUG 19276 --- [http-nio-8082-exec-10] o.s.w.s.view.freemarker.FreeMarkerView   : Rendering [hystrix/monitor.ftl]
+2023-10-27 11:45:59.754 DEBUG 19276 --- [http-nio-8082-exec-10] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:46:00.683  INFO 19276 --- [http-nio-8082-exec-9] ashboardConfiguration$ProxyStreamServlet : 
+
+Proxy opening connection to: http://localhost:8082/actuator/hystrix.stream
+
+
+2023-10-27 11:46:00.683  INFO 19276 --- [http-nio-8082-exec-5] ashboardConfiguration$ProxyStreamServlet : 
+
+Proxy opening connection to: http://localhost:8082/actuator/hystrix.stream
+
+
+2023-10-27 11:46:02.902 DEBUG 19276 --- [http-nio-8082-exec-10] o.s.web.servlet.DispatcherServlet        : GET "/favicon.ico", parameters={}
+2023-10-27 11:46:02.903 DEBUG 19276 --- [http-nio-8082-exec-10] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler [class path resource [META-INF/resources/], class path resource [resources/], class path resource [static/], class path resource [public/], ServletContext resource [/], class path resource []]
+2023-10-27 11:46:02.913 DEBUG 19276 --- [http-nio-8082-exec-10] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:46:34.148  INFO 9324 --- [AsyncResolver-bootstrap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2023-10-27 11:46:36.202 DEBUG 19276 --- [http-nio-8082-exec-3] o.s.web.servlet.DispatcherServlet        : POST "/api/v1/order", parameters={}
+2023-10-27 11:46:36.202 DEBUG 19276 --- [http-nio-8082-exec-3] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to public org.springframework.http.ResponseEntity<com.hoony.msa.order.system.common.ResponseVO> com.hoony.msa.order.springboot.rest.OrderController.addOrder(com.hoony.msa.order.domain.vo.OrderVO) throws java.lang.Exception
+2023-10-27 11:46:36.203 DEBUG 19276 --- [http-nio-8082-exec-3] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [com.hoony.msa.order.domain.vo.OrderVO@64db38f1]
+2023-10-27 11:46:36.207 DEBUG 18408 --- [http-nio-8081-exec-10] o.s.web.servlet.DispatcherServlet        : GET "/api/v1/member/4f3479bc-df66-45d4-871d-8041e8971d7a", parameters={}
+2023-10-27 11:46:36.208 DEBUG 18408 --- [http-nio-8081-exec-10] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to public java.lang.String com.hoony.msa.member.springboot.rest.UserController.getUseById(java.lang.String)
+2023-10-27 11:46:36.209 DEBUG 18408 --- [http-nio-8081-exec-10] m.m.a.RequestResponseBodyMethodProcessor : Using 'text/plain', given [*/*] and supported [text/plain, */*, text/plain, */*, application/json, application/*+json, application/json, application/*+json]
+2023-10-27 11:46:36.210 DEBUG 18408 --- [http-nio-8081-exec-10] m.m.a.RequestResponseBodyMethodProcessor : Writing ["string"]
+2023-10-27 11:46:36.210 DEBUG 18408 --- [http-nio-8081-exec-10] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:46:36.210 DEBUG 19276 --- [hystrix-msa-service-coffee-member-2] o.s.w.c.HttpMessageConverterExtractor    : Reading to [java.lang.String] as "text/plain;charset=UTF-8"
+2023-10-27 11:46:36.214 DEBUG 19276 --- [http-nio-8082-exec-3] c.h.m.o.springboot.rest.OrderController  : Member 조회 getUseById : 결과 userName ===> string
+2023-10-27 11:46:36.219 DEBUG 19276 --- [http-nio-8082-exec-3] c.h.m.order.system.queue.RabbitMQSender  : RabbitMQSender RabbitMQ Message is sended : ===>  com.hoony.msa.order.system.queue.RabbitMQMessage@6e9274e8
+2023-10-27 11:46:36.219 DEBUG 19276 --- [http-nio-8082-exec-3] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-10-27 11:46:36.219 DEBUG 19276 --- [http-nio-8082-exec-3] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.hoony.msa.order.system.common.ResponseVO@4b2abafa]
+2023-10-27 11:46:36.220 DEBUG 19276 --- [http-nio-8082-exec-3] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:46:36.227 DEBUG 9440 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] c.h.m.s.system.queue.RabbitMQReceiver    : Queue Message from Sender : resultStatusVO is ==> com.hoony.msa.status.domain.vo.StatusVO@30b559c5
+2023-10-27 11:46:54.006  INFO 18408 --- [AsyncResolver-bootstrap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2023-10-27 11:47:10.043  INFO 19276 --- [AsyncResolver-bootstrap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2023-10-27 11:47:25.358  INFO 9440 --- [AsyncResolver-bootstrap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2023-10-27 11:49:17.545  INFO 9440 --- [http-nio-8083-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-10-27 11:49:17.545  INFO 9440 --- [http-nio-8083-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2023-10-27 11:49:17.546 DEBUG 9440 --- [http-nio-8083-exec-2] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2023-10-27 11:49:17.558 DEBUG 9440 --- [http-nio-8083-exec-2] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2023-10-27 11:49:17.559  INFO 9440 --- [http-nio-8083-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 14 ms
+2023-10-27 11:49:17.581 DEBUG 9440 --- [http-nio-8083-exec-2] o.s.web.servlet.DispatcherServlet        : GET "/swagger-ui.html", parameters={}
+2023-10-27 11:49:17.587 DEBUG 9440 --- [http-nio-8083-exec-2] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/", "classpath:/resources/", "classpath:/static/", "classpath:/public/", "/"]
+2023-10-27 11:49:17.626 DEBUG 9440 --- [http-nio-8083-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:49:17.638 DEBUG 9440 --- [http-nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/springfox.css?v=2.9.2", parameters={masked}
+2023-10-27 11:49:17.639 DEBUG 9440 --- [http-nio-8083-exec-1] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:49:17.642 DEBUG 9440 --- [http-nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:49:17.651 DEBUG 9440 --- [http-nio-8083-exec-7] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/swagger-ui.css?v=2.9.2", parameters={masked}
+2023-10-27 11:49:17.652 DEBUG 9440 --- [http-nio-8083-exec-9] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/swagger-ui-bundle.js?v=2.9.2", parameters={masked}
+2023-10-27 11:49:17.652 DEBUG 9440 --- [http-nio-8083-exec-5] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/swagger-ui-standalone-preset.js?v=2.9.2", parameters={masked}
+2023-10-27 11:49:17.653 DEBUG 9440 --- [http-nio-8083-exec-7] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:49:17.653 DEBUG 9440 --- [http-nio-8083-exec-5] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:49:17.652 DEBUG 9440 --- [http-nio-8083-exec-6] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/springfox.js?v=2.9.2", parameters={masked}
+2023-10-27 11:49:17.653 DEBUG 9440 --- [http-nio-8083-exec-9] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:49:17.654 DEBUG 9440 --- [http-nio-8083-exec-6] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:49:17.659 DEBUG 9440 --- [http-nio-8083-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:49:17.661 DEBUG 9440 --- [http-nio-8083-exec-7] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:49:17.664 DEBUG 9440 --- [http-nio-8083-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:49:17.699 DEBUG 9440 --- [http-nio-8083-exec-9] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:49:17.824 DEBUG 9440 --- [http-nio-8083-exec-4] o.s.web.servlet.DispatcherServlet        : GET "/swagger-resources/configuration/ui", parameters={}
+2023-10-27 11:49:17.826 DEBUG 9440 --- [http-nio-8083-exec-4] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to public org.springframework.http.ResponseEntity<springfox.documentation.swagger.web.UiConfiguration> springfox.documentation.swagger.web.ApiResourceController.uiConfiguration()
+2023-10-27 11:49:17.859 DEBUG 9440 --- [http-nio-8083-exec-8] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/favicon-32x32.png?v=2.9.2", parameters={masked}
+2023-10-27 11:49:17.859 DEBUG 9440 --- [http-nio-8083-exec-8] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:49:17.891 DEBUG 9440 --- [http-nio-8083-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:49:17.903 DEBUG 9440 --- [http-nio-8083-exec-4] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [application/json] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-10-27 11:49:17.904 DEBUG 9440 --- [http-nio-8083-exec-4] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [springfox.documentation.swagger.web.UiConfiguration@f97c803]
+2023-10-27 11:49:17.907 DEBUG 9440 --- [http-nio-8083-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:49:18.006 DEBUG 9440 --- [http-nio-8083-exec-10] o.s.web.servlet.DispatcherServlet        : GET "/swagger-resources/configuration/security", parameters={}
+2023-10-27 11:49:18.006 DEBUG 9440 --- [http-nio-8083-exec-10] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to public org.springframework.http.ResponseEntity<springfox.documentation.swagger.web.SecurityConfiguration> springfox.documentation.swagger.web.ApiResourceController.securityConfiguration()
+2023-10-27 11:49:18.011 DEBUG 9440 --- [http-nio-8083-exec-10] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [application/json] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-10-27 11:49:18.011 DEBUG 9440 --- [http-nio-8083-exec-10] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [springfox.documentation.swagger.web.SecurityConfiguration@61f6de27]
+2023-10-27 11:49:18.012 DEBUG 9440 --- [http-nio-8083-exec-10] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:49:18.014 DEBUG 9440 --- [http-nio-8083-exec-3] o.s.web.servlet.DispatcherServlet        : GET "/swagger-resources", parameters={}
+2023-10-27 11:49:18.015 DEBUG 9440 --- [http-nio-8083-exec-3] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to public org.springframework.http.ResponseEntity<java.util.List<springfox.documentation.swagger.web.SwaggerResource>> springfox.documentation.swagger.web.ApiResourceController.swaggerResources()
+2023-10-27 11:49:18.017 DEBUG 9440 --- [http-nio-8083-exec-3] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [application/json] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-10-27 11:49:18.017 DEBUG 9440 --- [http-nio-8083-exec-3] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [[springfox.documentation.swagger.web.SwaggerResource@262688f9]]
+2023-10-27 11:49:18.019 DEBUG 9440 --- [http-nio-8083-exec-3] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:49:18.041 DEBUG 9440 --- [http-nio-8083-exec-2] o.s.web.servlet.DispatcherServlet        : GET "/v2/api-docs", parameters={}
+2023-10-27 11:49:18.041 DEBUG 9440 --- [http-nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/", parameters={}
+2023-10-27 11:49:18.042 DEBUG 9440 --- [http-nio-8083-exec-1] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/", "classpath:/resources/", "classpath:/static/", "classpath:/public/", "/"]
+2023-10-27 11:49:18.042 DEBUG 9440 --- [http-nio-8083-exec-1] o.s.w.s.r.ResourceHttpRequestHandler     : Resource not found
+2023-10-27 11:49:18.043 DEBUG 9440 --- [http-nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 404 NOT_FOUND
+2023-10-27 11:49:18.046 DEBUG 9440 --- [http-nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : "ERROR" dispatch for GET "/error", parameters={}
+2023-10-27 11:49:18.048 DEBUG 9440 --- [http-nio-8083-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to public org.springframework.http.ResponseEntity<java.util.Map<java.lang.String, java.lang.Object>> org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController.error(javax.servlet.http.HttpServletRequest)
+2023-10-27 11:49:18.050 DEBUG 9440 --- [http-nio-8083-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-10-27 11:49:18.051 DEBUG 9440 --- [http-nio-8083-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [{timestamp=Fri Oct 27 11:49:18 KST 2023, status=404, error=Not Found, message=No message available,  (truncated)...]
+2023-10-27 11:49:18.057 DEBUG 9440 --- [http-nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Exiting from "ERROR" dispatch, status 404
+2023-10-27 11:49:18.064 DEBUG 9440 --- [http-nio-8083-exec-6] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/fonts/titillium-web-v6-latin-700.woff2", parameters={}
+2023-10-27 11:49:18.065 DEBUG 9440 --- [http-nio-8083-exec-6] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:49:18.065 DEBUG 9440 --- [http-nio-8083-exec-7] o.s.web.servlet.DispatcherServlet        : GET "/csrf", parameters={}
+2023-10-27 11:49:18.065 DEBUG 9440 --- [http-nio-8083-exec-7] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/", "classpath:/resources/", "classpath:/static/", "classpath:/public/", "/"]
+2023-10-27 11:49:18.067 DEBUG 9440 --- [http-nio-8083-exec-7] o.s.w.s.r.ResourceHttpRequestHandler     : Resource not found
+2023-10-27 11:49:18.067 DEBUG 9440 --- [http-nio-8083-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:49:18.067 DEBUG 9440 --- [http-nio-8083-exec-7] o.s.web.servlet.DispatcherServlet        : Completed 404 NOT_FOUND
+2023-10-27 11:49:18.068 DEBUG 9440 --- [http-nio-8083-exec-7] o.s.web.servlet.DispatcherServlet        : "ERROR" dispatch for GET "/error", parameters={}
+2023-10-27 11:49:18.068 DEBUG 9440 --- [http-nio-8083-exec-7] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to public org.springframework.http.ResponseEntity<java.util.Map<java.lang.String, java.lang.Object>> org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController.error(javax.servlet.http.HttpServletRequest)
+2023-10-27 11:49:18.069 DEBUG 9440 --- [http-nio-8083-exec-7] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-10-27 11:49:18.069 DEBUG 9440 --- [http-nio-8083-exec-7] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [{timestamp=Fri Oct 27 11:49:18 KST 2023, status=404, error=Not Found, message=No message available,  (truncated)...]
+2023-10-27 11:49:18.070 DEBUG 9440 --- [http-nio-8083-exec-7] o.s.web.servlet.DispatcherServlet        : Exiting from "ERROR" dispatch, status 404
+2023-10-27 11:49:18.111 DEBUG 9440 --- [http-nio-8083-exec-2] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [application/json, */*] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-10-27 11:49:18.111 DEBUG 9440 --- [http-nio-8083-exec-2] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [springfox.documentation.spring.web.json.Json@1d09f3ca]
+2023-10-27 11:49:18.111 DEBUG 9440 --- [http-nio-8083-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:49:18.160 DEBUG 9440 --- [http-nio-8083-exec-8] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/fonts/open-sans-v15-latin-regular.woff2", parameters={}
+2023-10-27 11:49:18.160 DEBUG 9440 --- [http-nio-8083-exec-9] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/fonts/source-code-pro-v7-latin-300.woff2", parameters={}
+2023-10-27 11:49:18.160 DEBUG 9440 --- [http-nio-8083-exec-5] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/fonts/open-sans-v15-latin-700.woff2", parameters={}
+2023-10-27 11:49:18.160 DEBUG 9440 --- [http-nio-8083-exec-9] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:49:18.160 DEBUG 9440 --- [http-nio-8083-exec-5] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:49:18.160 DEBUG 9440 --- [http-nio-8083-exec-8] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:49:18.162 DEBUG 9440 --- [http-nio-8083-exec-9] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:49:18.162 DEBUG 9440 --- [http-nio-8083-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:49:18.162 DEBUG 9440 --- [http-nio-8083-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:49:24.430 DEBUG 9440 --- [http-nio-8083-exec-4] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/fonts/source-code-pro-v7-latin-600.woff2", parameters={}
+2023-10-27 11:49:24.431 DEBUG 9440 --- [http-nio-8083-exec-4] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:49:24.433 DEBUG 9440 --- [http-nio-8083-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:49:31.390 DEBUG 9440 --- [http-nio-8083-exec-10] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/fonts/titillium-web-v6-latin-regular.woff2", parameters={}
+2023-10-27 11:49:31.391 DEBUG 9440 --- [http-nio-8083-exec-10] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:49:31.392 DEBUG 9440 --- [http-nio-8083-exec-10] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:49:38.087 DEBUG 9440 --- [http-nio-8083-exec-3] o.s.web.servlet.DispatcherServlet        : GET "/api/v1/status", parameters={}
+2023-10-27 11:49:38.087 DEBUG 9440 --- [http-nio-8083-exec-3] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to public org.springframework.http.ResponseEntity<com.hoony.msa.status.system.common.ResponseVO> com.hoony.msa.status.springboot.rest.StatusController.getAllStatus()
+2023-10-27 11:49:38.135  INFO 9440 --- [http-nio-8083-exec-3] o.h.h.i.QueryTranslatorFactoryInitiator  : HHH000397: Using ASTQueryTranslatorFactory
+2023-10-27 11:49:38.243 DEBUG 9440 --- [http-nio-8083-exec-3] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-10-27 11:49:38.243 DEBUG 9440 --- [http-nio-8083-exec-3] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.hoony.msa.status.system.common.ResponseVO@43bf15c9]
+2023-10-27 11:49:38.244 DEBUG 9440 --- [http-nio-8083-exec-3] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:49:38.265 DEBUG 9440 --- [http-nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/webjars/springfox-swagger-ui/fonts/titillium-web-v6-latin-600.woff2", parameters={}
+2023-10-27 11:49:38.266 DEBUG 9440 --- [http-nio-8083-exec-1] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler ["classpath:/META-INF/resources/webjars/"]
+2023-10-27 11:49:38.267 DEBUG 9440 --- [http-nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:51:34.153  INFO 9324 --- [AsyncResolver-bootstrap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2023-10-27 11:51:54.022  INFO 18408 --- [AsyncResolver-bootstrap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2023-10-27 11:52:01.122 DEBUG 9324 --- [http-nio-9998-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/api/v1/status", parameters={}
+2023-10-27 11:52:01.151 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : ======================================
+2023-10-27 11:52:01.151 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : filterType
+2023-10-27 11:52:01.151 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : ======================================
+2023-10-27 11:52:01.151 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : filterType
+2023-10-27 11:52:01.151 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : ======================================
+2023-10-27 11:52:01.151 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : filterOrder
+2023-10-27 11:52:01.151 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : ======================================
+2023-10-27 11:52:01.151 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : filterOrder
+2023-10-27 11:52:01.151 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : ======================================
+2023-10-27 11:52:01.151 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : filterOrder
+2023-10-27 11:52:01.151 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : ======================================
+2023-10-27 11:52:01.151 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : filterOrder
+2023-10-27 11:52:01.151 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : ======================================
+2023-10-27 11:52:01.151 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : filterOrder
+2023-10-27 11:52:01.151 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : ======================================
+2023-10-27 11:52:01.151 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : filterOrder
+2023-10-27 11:52:01.151 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : ======================================
+2023-10-27 11:52:01.151 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : filterOrder
+2023-10-27 11:52:01.151 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : ======================================
+2023-10-27 11:52:01.151 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : filterOrder
+2023-10-27 11:52:01.151 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : ======================================
+2023-10-27 11:52:01.151 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : filterOrder
+2023-10-27 11:52:01.158 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : ======================================
+2023-10-27 11:52:01.158 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : filterType
+2023-10-27 11:52:01.158 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : ======================================
+2023-10-27 11:52:01.158 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : shouldFilter
+2023-10-27 11:52:01.158 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : Processing Auth filter
+2023-10-27 11:52:01.158 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : ======================================
+2023-10-27 11:52:01.158 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : run
+2023-10-27 11:52:01.158  INFO 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : GET request to http://localhost:9998/api/v1/status
+2023-10-27 11:52:01.158 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : ======================================
+2023-10-27 11:52:01.158 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : filterType
+2023-10-27 11:52:01.159 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : ======================================
+2023-10-27 11:52:01.159 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : filterType
+2023-10-27 11:52:01.159 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : ======================================
+2023-10-27 11:52:01.159 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : shouldFilter
+2023-10-27 11:52:01.159 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : Processing Auth filter
+2023-10-27 11:52:01.159 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : ======================================
+2023-10-27 11:52:01.159 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : run
+2023-10-27 11:52:01.159  INFO 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : GET request to http://localhost:9998/api/v1/status
+2023-10-27 11:52:01.159 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : ======================================
+2023-10-27 11:52:01.159 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : filterType
+2023-10-27 11:52:01.160 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : ======================================
+2023-10-27 11:52:01.160 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : filterType
+2023-10-27 11:52:01.160 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : ======================================
+2023-10-27 11:52:01.160 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : filterType
+2023-10-27 11:52:01.393  INFO 9324 --- [http-nio-9998-exec-1] c.netflix.config.ChainedDynamicProperty  : Flipping property: msa-service-coffee-status.ribbon.ActiveConnectionsLimit to use NEXT property: niws.loadbalancer.availabilityFilteringRule.activeConnectionsLimit = 2147483647
+2023-10-27 11:52:01.436  INFO 9324 --- [http-nio-9998-exec-1] c.n.u.concurrent.ShutdownEnabledTimer    : Shutdown hook installed for: NFLoadBalancer-PingTimer-msa-service-coffee-status
+2023-10-27 11:52:01.436  INFO 9324 --- [http-nio-9998-exec-1] c.netflix.loadbalancer.BaseLoadBalancer  : Client: msa-service-coffee-status instantiated a LoadBalancer: DynamicServerListLoadBalancer:{NFLoadBalancer:name=msa-service-coffee-status,current list of Servers=[],Load balancer stats=Zone stats: {},Server stats: []}ServerList:null
+2023-10-27 11:52:01.453  INFO 9324 --- [http-nio-9998-exec-1] c.n.l.DynamicServerListLoadBalancer      : Using serverListUpdater PollingServerListUpdater
+2023-10-27 11:52:01.514  INFO 9324 --- [http-nio-9998-exec-1] c.netflix.config.ChainedDynamicProperty  : Flipping property: msa-service-coffee-status.ribbon.ActiveConnectionsLimit to use NEXT property: niws.loadbalancer.availabilityFilteringRule.activeConnectionsLimit = 2147483647
+2023-10-27 11:52:01.515  INFO 9324 --- [http-nio-9998-exec-1] c.n.l.DynamicServerListLoadBalancer      : DynamicServerListLoadBalancer for client msa-service-coffee-status initialized: DynamicServerListLoadBalancer:{NFLoadBalancer:name=msa-service-coffee-status,current list of Servers=[192.168.179.1:8083],Load balancer stats=Zone stats: {defaultzone=[Zone:defaultzone;	Instance count:1;	Active connections count: 0;	Circuit breaker tripped count: 0;	Active connections per server: 0.0;]
+},Server stats: [[Server:192.168.179.1:8083;	Zone:defaultZone;	Total Requests:0;	Successive connection failure:0;	Total blackout seconds:0;	Last connection made:Thu Jan 01 09:00:00 KST 1970;	First connection made: Thu Jan 01 09:00:00 KST 1970;	Active Connections:0;	total failure count in last (1000) msecs:0;	average resp time:0.0;	90 percentile resp time:0.0;	95 percentile resp time:0.0;	min resp time:0.0;	max resp time:0.0;	stddev resp time:0.0]
+]}ServerList:org.springframework.cloud.netflix.ribbon.eureka.DomainExtractingServerList@3e941ea7
+2023-10-27 11:52:01.665 DEBUG 9440 --- [http-nio-8083-exec-5] o.s.web.servlet.DispatcherServlet        : GET "/api/v1/status", parameters={}
+2023-10-27 11:52:01.665 DEBUG 9440 --- [http-nio-8083-exec-5] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to public org.springframework.http.ResponseEntity<com.hoony.msa.status.system.common.ResponseVO> com.hoony.msa.status.springboot.rest.StatusController.getAllStatus()
+2023-10-27 11:52:01.668 DEBUG 9440 --- [http-nio-8083-exec-5] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json;q=0.8', given [text/html, application/xhtml+xml, image/avif, image/webp, image/apng, application/xml;q=0.9, application/signed-exchange;v=b3;q=0.7, */*;q=0.8] and supported [application/json, application/*+json, application/json, application/*+json]
+2023-10-27 11:52:01.668 DEBUG 9440 --- [http-nio-8083-exec-5] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.hoony.msa.status.system.common.ResponseVO@78716206]
+2023-10-27 11:52:01.669 DEBUG 9440 --- [http-nio-8083-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:52:01.697 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : ======================================
+2023-10-27 11:52:01.697 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : filterType
+2023-10-27 11:52:01.698 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : ======================================
+2023-10-27 11:52:01.698 DEBUG 9324 --- [http-nio-9998-exec-1] c.h.m.z.system.config.AuthConfiguration  : filterType
+2023-10-27 11:52:01.700 DEBUG 9324 --- [http-nio-9998-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:52:01.785 DEBUG 9324 --- [http-nio-9998-exec-4] o.s.web.servlet.DispatcherServlet        : GET "/favicon.ico", parameters={}
+2023-10-27 11:52:01.785 DEBUG 9324 --- [http-nio-9998-exec-4] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler [class path resource [META-INF/resources/], class path resource [resources/], class path resource [static/], class path resource [public/], ServletContext resource [/], class path resource []]
+2023-10-27 11:52:01.809 DEBUG 9324 --- [http-nio-9998-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2023-10-27 11:52:02.464  INFO 9324 --- [PollingServerListUpdater-0] c.netflix.config.ChainedDynamicProperty  : Flipping property: msa-service-coffee-status.ribbon.ActiveConnectionsLimit to use NEXT property: niws.loadbalancer.availabilityFilteringRule.activeConnectionsLimit = 2147483647
+2023-10-27 11:52:10.056  INFO 19276 --- [AsyncResolver-bootstrap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2023-10-27 11:52:25.361  INFO 9440 --- [AsyncResolver-bootstrap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2023-10-27 11:56:34.167  INFO 9324 --- [AsyncResolver-bootstrap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2023-10-27 11:56:54.033  INFO 18408 --- [AsyncResolver-bootstrap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2023-10-27 11:57:10.057  INFO 19276 --- [AsyncResolver-bootstrap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2023-10-27 11:57:25.374  INFO 9440 --- [AsyncResolver-bootstrap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2023-10-27 11:57:27.237 ERROR 19276 --- [http-nio-8082-exec-5] ashboardConfiguration$ProxyStreamServlet : Error proxying request: http://localhost:8082/actuator/hystrix.stream
+
+org.apache.http.MalformedChunkCodingException: Bad chunk header: type":"HystrixThreadPool","name":"msa-service-coffee-member","currentTime":1698375446731,"currentActiveCount":0,"currentCompletedTaskCount":2,"currentCorePoolSize":10,"currentLargestPoolSize":2,"currentMaximumPoolSize":10,"currentPoolSize":2,"currentQueueSize":0,"currentTaskCount":2,"rollingCountThreadsExecuted":0,"rollingMaxActiveThreads":0,"rollingCountCommandRejections":0,"propertyValue_queueSizeRejectionThreshold":5,"propertyValue_metricsRollingStatisticalWindowInMilliseconds":10000,"reportingHosts":1}
+	at org.apache.http.impl.io.ChunkedInputStream.getChunkSize(ChunkedInputStream.java:274) ~[httpcore-4.4.11.jar:4.4.11]
+	at org.apache.http.impl.io.ChunkedInputStream.nextChunk(ChunkedInputStream.java:222) ~[httpcore-4.4.11.jar:4.4.11]
+	at org.apache.http.impl.io.ChunkedInputStream.read(ChunkedInputStream.java:147) ~[httpcore-4.4.11.jar:4.4.11]
+	at org.apache.http.conn.EofSensorInputStream.read(EofSensorInputStream.java:118) ~[httpclient-4.5.9.jar:4.5.9]
+	at org.springframework.cloud.netflix.hystrix.dashboard.HystrixDashboardConfiguration$ProxyStreamServlet.doGet(HystrixDashboardConfiguration.java:194) ~[spring-cloud-netflix-hystrix-dashboard-2.1.2.RELEASE.jar:2.1.2.RELEASE]
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:634) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:741) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:231) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:166) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-embed-websocket-9.0.22.jar:9.0.22]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:166) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at com.hoony.msa.order.system.config.WebConfiguration.doFilter(WebConfiguration.java:39) ~[classes/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:166) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.springframework.boot.actuate.web.trace.servlet.HttpTraceFilter.doFilterInternal(HttpTraceFilter.java:88) ~[spring-boot-actuator-2.1.7.RELEASE.jar:2.1.7.RELEASE]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:118) ~[spring-web-5.1.9.RELEASE.jar:5.1.9.RELEASE]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:166) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:99) ~[spring-web-5.1.9.RELEASE.jar:5.1.9.RELEASE]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:118) ~[spring-web-5.1.9.RELEASE.jar:5.1.9.RELEASE]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:166) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:92) ~[spring-web-5.1.9.RELEASE.jar:5.1.9.RELEASE]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:118) ~[spring-web-5.1.9.RELEASE.jar:5.1.9.RELEASE]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:166) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.springframework.web.filter.HiddenHttpMethodFilter.doFilterInternal(HiddenHttpMethodFilter.java:93) ~[spring-web-5.1.9.RELEASE.jar:5.1.9.RELEASE]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:118) ~[spring-web-5.1.9.RELEASE.jar:5.1.9.RELEASE]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:166) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.springframework.boot.actuate.metrics.web.servlet.WebMvcMetricsFilter.filterAndRecordMetrics(WebMvcMetricsFilter.java:114) ~[spring-boot-actuator-2.1.7.RELEASE.jar:2.1.7.RELEASE]
+	at org.springframework.boot.actuate.metrics.web.servlet.WebMvcMetricsFilter.doFilterInternal(WebMvcMetricsFilter.java:104) ~[spring-boot-actuator-2.1.7.RELEASE.jar:2.1.7.RELEASE]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:118) ~[spring-web-5.1.9.RELEASE.jar:5.1.9.RELEASE]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:166) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:200) ~[spring-web-5.1.9.RELEASE.jar:5.1.9.RELEASE]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:118) ~[spring-web-5.1.9.RELEASE.jar:5.1.9.RELEASE]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:166) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:202) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:96) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:490) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:139) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:92) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:343) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:408) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:66) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:853) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1587) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:49) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at java.base/java.lang.Thread.run(Thread.java:834) ~[na:na]
+
+2023-10-27 11:57:27.254 ERROR 19276 --- [http-nio-8082-exec-6] .c.c.C.[.[.[.[.stream-actuator-endpoint] : Servlet.service() for servlet [hystrix.stream-actuator-endpoint] in context with path [] threw exception
+
+java.lang.IllegalArgumentException: newPosition > limit: (8192 > 1960)
+	at java.base/java.nio.Buffer.createPositionException(Buffer.java:318) ~[na:na]
+	at java.base/java.nio.Buffer.position(Buffer.java:293) ~[na:na]
+	at java.base/java.nio.ByteBuffer.position(ByteBuffer.java:1158) ~[na:na]
+	at java.base/sun.nio.ch.IOUtil.write(IOUtil.java:82) ~[na:na]
+	at java.base/sun.nio.ch.IOUtil.write(IOUtil.java:50) ~[na:na]
+	at java.base/sun.nio.ch.SocketChannelImpl.write(SocketChannelImpl.java:466) ~[na:na]
+	at org.apache.tomcat.util.net.NioChannel.write(NioChannel.java:140) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.tomcat.util.net.NioBlockingSelector.write(NioBlockingSelector.java:101) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.tomcat.util.net.NioSelectorPool.write(NioSelectorPool.java:152) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.tomcat.util.net.NioEndpoint$NioSocketWrapper.doWrite(NioEndpoint.java:1261) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.tomcat.util.net.SocketWrapperBase.doWrite(SocketWrapperBase.java:793) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.tomcat.util.net.SocketWrapperBase.flushBlocking(SocketWrapperBase.java:746) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.tomcat.util.net.SocketWrapperBase.flush(SocketWrapperBase.java:736) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.coyote.http11.Http11OutputBuffer$SocketOutputBuffer.flush(Http11OutputBuffer.java:564) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.coyote.http11.filters.ChunkedOutputFilter.flush(ChunkedOutputFilter.java:157) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.coyote.http11.Http11OutputBuffer.flush(Http11OutputBuffer.java:217) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.coyote.http11.Http11Processor.flush(Http11Processor.java:1150) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.coyote.AbstractProcessor.action(AbstractProcessor.java:394) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.coyote.Response.action(Response.java:209) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.connector.OutputBuffer.doFlush(OutputBuffer.java:295) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.connector.OutputBuffer.flush(OutputBuffer.java:262) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.connector.CoyoteWriter.flush(CoyoteWriter.java:94) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.connector.CoyoteWriter.checkError(CoyoteWriter.java:119) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at com.netflix.hystrix.contrib.sample.stream.HystrixSampleSseServlet.handleRequest(HystrixSampleSseServlet.java:165) ~[hystrix-metrics-event-stream-1.5.18.jar:1.5.18]
+	at com.netflix.hystrix.contrib.sample.stream.HystrixSampleSseServlet.doGet(HystrixSampleSseServlet.java:74) ~[hystrix-metrics-event-stream-1.5.18.jar:1.5.18]
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:634) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:741) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:231) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:166) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-embed-websocket-9.0.22.jar:9.0.22]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:166) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at com.hoony.msa.order.system.config.WebConfiguration.doFilter(WebConfiguration.java:39) ~[classes/:na]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:166) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.springframework.boot.actuate.web.trace.servlet.HttpTraceFilter.doFilterInternal(HttpTraceFilter.java:88) ~[spring-boot-actuator-2.1.7.RELEASE.jar:2.1.7.RELEASE]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:118) ~[spring-web-5.1.9.RELEASE.jar:5.1.9.RELEASE]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:166) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:99) ~[spring-web-5.1.9.RELEASE.jar:5.1.9.RELEASE]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:118) ~[spring-web-5.1.9.RELEASE.jar:5.1.9.RELEASE]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:166) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:92) ~[spring-web-5.1.9.RELEASE.jar:5.1.9.RELEASE]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:118) ~[spring-web-5.1.9.RELEASE.jar:5.1.9.RELEASE]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:166) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.springframework.web.filter.HiddenHttpMethodFilter.doFilterInternal(HiddenHttpMethodFilter.java:93) ~[spring-web-5.1.9.RELEASE.jar:5.1.9.RELEASE]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:118) ~[spring-web-5.1.9.RELEASE.jar:5.1.9.RELEASE]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:166) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.springframework.boot.actuate.metrics.web.servlet.WebMvcMetricsFilter.filterAndRecordMetrics(WebMvcMetricsFilter.java:114) ~[spring-boot-actuator-2.1.7.RELEASE.jar:2.1.7.RELEASE]
+	at org.springframework.boot.actuate.metrics.web.servlet.WebMvcMetricsFilter.doFilterInternal(WebMvcMetricsFilter.java:104) ~[spring-boot-actuator-2.1.7.RELEASE.jar:2.1.7.RELEASE]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:118) ~[spring-web-5.1.9.RELEASE.jar:5.1.9.RELEASE]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:166) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:200) ~[spring-web-5.1.9.RELEASE.jar:5.1.9.RELEASE]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:118) ~[spring-web-5.1.9.RELEASE.jar:5.1.9.RELEASE]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:166) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:202) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:96) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:490) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:139) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:92) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:343) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:408) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:66) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:853) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1587) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:49) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[na:na]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) ~[tomcat-embed-core-9.0.22.jar:9.0.22]
+	at java.base/java.lang.Thread.run(Thread.java:834) ~[na:na]
+
+2023-10-27 11:57:27.259 DEBUG 19276 --- [http-nio-8082-exec-6] o.s.web.servlet.DispatcherServlet        : "INCLUDE" dispatch for GET "/error", parameters={}
+2023-10-27 11:57:27.262 DEBUG 19276 --- [http-nio-8082-exec-6] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to public org.springframework.http.ResponseEntity<java.util.Map<java.lang.String, java.lang.Object>> org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController.error(javax.servlet.http.HttpServletRequest)
+2023-10-27 11:57:27.266 DEBUG 19276 --- [http-nio-8082-exec-6] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Found 'Content-Type:text/event-stream;charset=UTF-8' in response
+2023-10-27 11:57:27.279  WARN 19276 --- [http-nio-8082-exec-6] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpMediaTypeNotAcceptableException: Could not find acceptable representation]
+2023-10-27 11:57:27.280 DEBUG 19276 --- [http-nio-8082-exec-6] o.s.web.servlet.DispatcherServlet        : Exiting from "INCLUDE" dispatch, status 200
+2023-10-27 11:57:30.245  INFO 19276 --- [http-nio-8082-exec-1] ashboardConfiguration$ProxyStreamServlet : 
+
+Proxy opening connection to: http://localhost:8082/actuator/hystrix.stream
+
+
